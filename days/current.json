@@ -1,93 +1,87 @@
 {
-  "day": 4,
-  "date": "2026-11-28",
+  "day": 5,
+  "date": "2026-11-29",
   "career": {
-    "answer": "torres",
-    "display": "Fernando Torres",
-    "wikipedia_title": "Fernando Torres",
+    "answer": "shevchenko",
+    "display": "Andriy Shevchenko",
+    "wikipedia_title": "Andriy Shevchenko",
     "clubs": [
       {
-        "name": "Atlético Madrid",
-        "years": "2001–07",
-        "apps": 174,
-        "goals": 75
-      },
-      {
-        "name": "Liverpool",
-        "years": "2007–11",
-        "apps": 102,
-        "goals": 65
-      },
-      {
-        "name": "Chelsea",
-        "years": "2011–15",
-        "apps": 110,
-        "goals": 20
+        "name": "Dynamo Kyiv",
+        "years": "1994–99",
+        "apps": 176,
+        "goals": 121
       },
       {
         "name": "AC Milan",
-        "years": "2014–15",
-        "apps": 10,
-        "goals": 1
+        "years": "1999–06",
+        "apps": 173,
+        "goals": 127
       },
       {
-        "name": "Atlético Madrid",
-        "years": "2015–17",
-        "apps": 43,
-        "goals": 15
+        "name": "Chelsea",
+        "years": "2006–09",
+        "apps": 77,
+        "goals": 9
       },
       {
-        "name": "Sagan Tosu",
-        "years": "2018",
-        "apps": 22,
-        "goals": 5
+        "name": "AC Milan",
+        "years": "2008–09",
+        "apps": 56,
+        "goals": 26
+      },
+      {
+        "name": "Dynamo Kyiv",
+        "years": "2009–12",
+        "apps": 55,
+        "goals": 22
       }
     ]
   },
   "starting11": {
-    "answer": "gotze",
-    "display": "Mario Götze",
+    "answer": "ballack",
+    "display": "Michael Ballack",
     "match": {
-      "home": "Germany",
-      "away": "Argentina",
-      "competition": "FIFA World Cup Final",
-      "venue": "Estádio do Maracanã, Rio de Janeiro",
-      "date": "13 July 2014",
-      "wikipedia_title": "2014 FIFA World Cup Final"
+      "home": "Manchester United",
+      "away": "Chelsea",
+      "competition": "UEFA Champions League Final",
+      "venue": "Luzhniki Stadium, Moscow",
+      "date": "21 May 2008",
+      "wikipedia_title": "2008 UEFA Champions League Final"
     },
-    "lineup_hint": "Germany: Neuer; Lahm, Boateng, Hummels, Höwedes; Schweinsteiger, Khedira; Müller, Kroos, Özil; Klose"
+    "lineup_hint": "Chelsea: Čech; Essien, Carvalho, Terry, A. Cole; Makelele, Ballack; Kalou, Lampard, J. Cole; Drogba"
   },
   "earworm": {
-    "display": "Bittersweet Symphony — The Verve",
+    "display": "Somebody That I Used to Know — Gotye",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 398570642
+    "deezer_id": 119615552
   },
   "guess_the_year": {
-    "answer": 2011,
+    "answer": 2017,
     "clues": [
-      "An earthquake and tsunami in Japan triggered the Fukushima nuclear disaster",
-      "Osama Bin Laden was shot dead in a compound in Abbottabad, Pakistan",
-      "Amy Winehouse died aged 27",
-      "Uprisings swept through the Arab world, toppling governments that had stood for decades",
-      "Barcelona became European champions for the fourth time in their history"
+      "Donald Trump's inauguration sparked one of the largest single-day protests in American history",
+      "A suicide bomber killed 22 people leaving an Ariana Grande concert attended mostly by teenagers",
+      "Hurricane Harvey made landfall in Texas as one of the most powerful Atlantic hurricanes ever recorded",
+      "Wonder Woman became one of the most commercially successful films of the year",
+      "Real Madrid became the first team to retain the Champions League in the modern era"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the most notorious island prison in American history stood",
-    "location_name": "Alcatraz Island, San Francisco Bay, USA",
-    "lat": 37.8267,
-    "lng": -122.423
+    "question": "Where CSKA Moscow play their home games",
+    "location_name": "VEB Arena, Moscow, Russia",
+    "lat": 55.7158,
+    "lng": 37.7503
   },
   "filmography": {
-    "answer": "christian_bale",
-    "display": "Christian Bale",
+    "answer": "meryl_streep",
+    "display": "Meryl Streep",
     "films": [
-      "Thor: Love and Thunder",
-      "The Big Short",
-      "Ford v Ferrari",
-      "The Fighter",
-      "American Psycho",
-      "The Dark Knight"
+      "Kramer vs. Kramer",
+      "Julie & Julia",
+      "Heartburn",
+      "The Iron Lady",
+      "Sophie's Choice",
+      "The Devil Wears Prada"
     ]
   }
 }

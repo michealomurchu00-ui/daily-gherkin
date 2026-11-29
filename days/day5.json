@@ -1,0 +1,87 @@
+{
+  "day": 5,
+  "date": "2026-11-29",
+  "career": {
+    "answer": "shevchenko",
+    "display": "Andriy Shevchenko",
+    "wikipedia_title": "Andriy Shevchenko",
+    "clubs": [
+      {
+        "name": "Dynamo Kyiv",
+        "years": "1994–99",
+        "apps": 176,
+        "goals": 121
+      },
+      {
+        "name": "AC Milan",
+        "years": "1999–06",
+        "apps": 173,
+        "goals": 127
+      },
+      {
+        "name": "Chelsea",
+        "years": "2006–09",
+        "apps": 77,
+        "goals": 9
+      },
+      {
+        "name": "AC Milan",
+        "years": "2008–09",
+        "apps": 56,
+        "goals": 26
+      },
+      {
+        "name": "Dynamo Kyiv",
+        "years": "2009–12",
+        "apps": 55,
+        "goals": 22
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "ballack",
+    "display": "Michael Ballack",
+    "match": {
+      "home": "Manchester United",
+      "away": "Chelsea",
+      "competition": "UEFA Champions League Final",
+      "venue": "Luzhniki Stadium, Moscow",
+      "date": "21 May 2008",
+      "wikipedia_title": "2008 UEFA Champions League Final"
+    },
+    "lineup_hint": "Chelsea: Čech; Essien, Carvalho, Terry, A. Cole; Makelele, Ballack; Kalou, Lampard, J. Cole; Drogba"
+  },
+  "earworm": {
+    "display": "Somebody That I Used to Know — Gotye",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 119615552
+  },
+  "guess_the_year": {
+    "answer": 2017,
+    "clues": [
+      "Donald Trump's inauguration sparked one of the largest single-day protests in American history",
+      "A suicide bomber killed 22 people leaving an Ariana Grande concert attended mostly by teenagers",
+      "Hurricane Harvey made landfall in Texas as one of the most powerful Atlantic hurricanes ever recorded",
+      "Wonder Woman became one of the most commercially successful films of the year",
+      "Real Madrid became the first team to retain the Champions League in the modern era"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where CSKA Moscow play their home games",
+    "location_name": "VEB Arena, Moscow, Russia",
+    "lat": 55.7158,
+    "lng": 37.7503
+  },
+  "filmography": {
+    "answer": "meryl_streep",
+    "display": "Meryl Streep",
+    "films": [
+      "Kramer vs. Kramer",
+      "Julie & Julia",
+      "Heartburn",
+      "The Iron Lady",
+      "Sophie's Choice",
+      "The Devil Wears Prada"
+    ]
+  }
+}
