@@ -1,87 +1,117 @@
 {
-  "day": 5,
-  "date": "2026-11-29",
+  "day": 6,
+  "date": "2026-11-30",
   "career": {
-    "answer": "shevchenko",
-    "display": "Andriy Shevchenko",
-    "wikipedia_title": "Andriy Shevchenko",
+    "answer": "etoo",
+    "display": "Samuel Eto'o",
+    "wikipedia_title": "Samuel Eto'o",
     "clubs": [
       {
-        "name": "Dynamo Kyiv",
-        "years": "1994–99",
-        "apps": 176,
-        "goals": 121
+        "name": "Real Madrid",
+        "years": "1997",
+        "apps": 0,
+        "goals": 0
       },
       {
-        "name": "AC Milan",
-        "years": "1999–06",
-        "apps": 173,
-        "goals": 127
+        "name": "Leganés",
+        "years": "1997–98",
+        "apps": 19,
+        "goals": 4
+      },
+      {
+        "name": "Mallorca",
+        "years": "1999–04",
+        "apps": 103,
+        "goals": 54
+      },
+      {
+        "name": "Barcelona",
+        "years": "2004–09",
+        "apps": 145,
+        "goals": 108
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2009–11",
+        "apps": 88,
+        "goals": 53
+      },
+      {
+        "name": "Anzhi Makhachkala",
+        "years": "2011–13",
+        "apps": 65,
+        "goals": 32
       },
       {
         "name": "Chelsea",
-        "years": "2006–09",
-        "apps": 77,
+        "years": "2013–14",
+        "apps": 19,
         "goals": 9
       },
       {
-        "name": "AC Milan",
-        "years": "2008–09",
-        "apps": 56,
-        "goals": 26
+        "name": "Everton",
+        "years": "2014",
+        "apps": 12,
+        "goals": 2
       },
       {
-        "name": "Dynamo Kyiv",
-        "years": "2009–12",
-        "apps": 55,
-        "goals": 22
+        "name": "Sampdoria",
+        "years": "2014–15",
+        "apps": 12,
+        "goals": 5
+      },
+      {
+        "name": "Antalyaspor",
+        "years": "2015–17",
+        "apps": 27,
+        "goals": 15
       }
     ]
   },
   "starting11": {
-    "answer": "ballack",
-    "display": "Michael Ballack",
+    "answer": "baggio",
+    "display": "Roberto Baggio",
     "match": {
-      "home": "Manchester United",
-      "away": "Chelsea",
-      "competition": "UEFA Champions League Final",
-      "venue": "Luzhniki Stadium, Moscow",
-      "date": "21 May 2008",
-      "wikipedia_title": "2008 UEFA Champions League Final"
+      "home": "Brazil",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Rose Bowl, Pasadena",
+      "date": "17 July 1994",
+      "wikipedia_title": "1994 FIFA World Cup Final"
     },
-    "lineup_hint": "Chelsea: Čech; Essien, Carvalho, Terry, A. Cole; Makelele, Ballack; Kalou, Lampard, J. Cole; Drogba"
+    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
   },
   "earworm": {
-    "display": "Somebody That I Used to Know — Gotye",
+    "display": "Take On Me — a-ha",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 119615552
+    "deezer_id": 664107
   },
   "guess_the_year": {
-    "answer": 2017,
+    "answer": 2016,
     "clues": [
-      "Donald Trump's inauguration sparked one of the largest single-day protests in American history",
-      "A suicide bomber killed 22 people leaving an Ariana Grande concert attended mostly by teenagers",
-      "Hurricane Harvey made landfall in Texas as one of the most powerful Atlantic hurricanes ever recorded",
-      "Wonder Woman became one of the most commercially successful films of the year",
-      "Real Madrid became the first team to retain the Champions League in the modern era"
+      "David Bowie died just two days after releasing his final album",
+      "Voters in the UK chose to leave the EU in a referendum that shocked the world",
+      "Donald Trump won the US presidential election",
+      "Athletes competed in the first South American Olympics",
+      "A 5000-1 outsider won the Premier League"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where CSKA Moscow play their home games",
-    "location_name": "VEB Arena, Moscow, Russia",
-    "lat": 55.7158,
-    "lng": 37.7503
+    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
+    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
+    "lat": 40.7115,
+    "lng": -74.0134
   },
   "filmography": {
-    "answer": "meryl_streep",
-    "display": "Meryl Streep",
+    "answer": "denzel_washington",
+    "display": "Denzel Washington",
     "films": [
-      "Kramer vs. Kramer",
-      "Julie & Julia",
-      "Heartburn",
-      "The Iron Lady",
-      "Sophie's Choice",
-      "The Devil Wears Prada"
+      "Philadelphia",
+      "American Gangster",
+      "Man on Fire",
+      "Remember the Titans",
+      "Malcolm X",
+      "Training Day"
     ]
   }
 }

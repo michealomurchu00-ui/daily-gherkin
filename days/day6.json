@@ -1,0 +1,117 @@
+{
+  "day": 6,
+  "date": "2026-11-30",
+  "career": {
+    "answer": "etoo",
+    "display": "Samuel Eto'o",
+    "wikipedia_title": "Samuel Eto'o",
+    "clubs": [
+      {
+        "name": "Real Madrid",
+        "years": "1997",
+        "apps": 0,
+        "goals": 0
+      },
+      {
+        "name": "Leganés",
+        "years": "1997–98",
+        "apps": 19,
+        "goals": 4
+      },
+      {
+        "name": "Mallorca",
+        "years": "1999–04",
+        "apps": 103,
+        "goals": 54
+      },
+      {
+        "name": "Barcelona",
+        "years": "2004–09",
+        "apps": 145,
+        "goals": 108
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2009–11",
+        "apps": 88,
+        "goals": 53
+      },
+      {
+        "name": "Anzhi Makhachkala",
+        "years": "2011–13",
+        "apps": 65,
+        "goals": 32
+      },
+      {
+        "name": "Chelsea",
+        "years": "2013–14",
+        "apps": 19,
+        "goals": 9
+      },
+      {
+        "name": "Everton",
+        "years": "2014",
+        "apps": 12,
+        "goals": 2
+      },
+      {
+        "name": "Sampdoria",
+        "years": "2014–15",
+        "apps": 12,
+        "goals": 5
+      },
+      {
+        "name": "Antalyaspor",
+        "years": "2015–17",
+        "apps": 27,
+        "goals": 15
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "baggio",
+    "display": "Roberto Baggio",
+    "match": {
+      "home": "Brazil",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Rose Bowl, Pasadena",
+      "date": "17 July 1994",
+      "wikipedia_title": "1994 FIFA World Cup Final"
+    },
+    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
+  },
+  "earworm": {
+    "display": "Take On Me — a-ha",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 664107
+  },
+  "guess_the_year": {
+    "answer": 2016,
+    "clues": [
+      "David Bowie died just two days after releasing his final album",
+      "Voters in the UK chose to leave the EU in a referendum that shocked the world",
+      "Donald Trump won the US presidential election",
+      "Athletes competed in the first South American Olympics",
+      "A 5000-1 outsider won the Premier League"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
+    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
+    "lat": 40.7115,
+    "lng": -74.0134
+  },
+  "filmography": {
+    "answer": "denzel_washington",
+    "display": "Denzel Washington",
+    "films": [
+      "Philadelphia",
+      "American Gangster",
+      "Man on Fire",
+      "Remember the Titans",
+      "Malcolm X",
+      "Training Day"
+    ]
+  }
+}
