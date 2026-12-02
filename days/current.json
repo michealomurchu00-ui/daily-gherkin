@@ -1,117 +1,93 @@
 {
-  "day": 6,
-  "date": "2026-11-30",
+  "day": 7,
+  "date": "2026-12-02",
   "career": {
-    "answer": "etoo",
-    "display": "Samuel Eto'o",
-    "wikipedia_title": "Samuel Eto'o",
+    "answer": "wrightphillips",
+    "display": "Shaun Wright-Phillips",
+    "wikipedia_title": "Shaun Wright-Phillips",
     "clubs": [
       {
-        "name": "Real Madrid",
-        "years": "1997",
-        "apps": 0,
-        "goals": 0
-      },
-      {
-        "name": "Leganés",
-        "years": "1997–98",
-        "apps": 19,
-        "goals": 4
-      },
-      {
-        "name": "Mallorca",
-        "years": "1999–04",
-        "apps": 103,
-        "goals": 54
-      },
-      {
-        "name": "Barcelona",
-        "years": "2004–09",
-        "apps": 145,
-        "goals": 108
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2009–11",
-        "apps": 88,
-        "goals": 53
-      },
-      {
-        "name": "Anzhi Makhachkala",
-        "years": "2011–13",
-        "apps": 65,
-        "goals": 32
+        "name": "Manchester City",
+        "years": "2000–05",
+        "apps": 93,
+        "goals": 18
       },
       {
         "name": "Chelsea",
-        "years": "2013–14",
-        "apps": 19,
-        "goals": 9
+        "years": "2005–08",
+        "apps": 83,
+        "goals": 14
       },
       {
-        "name": "Everton",
+        "name": "Manchester City",
+        "years": "2008–11",
+        "apps": 91,
+        "goals": 16
+      },
+      {
+        "name": "Queens Park Rangers",
+        "years": "2011–14",
+        "apps": 68,
+        "goals": 8
+      },
+      {
+        "name": "Bursaspor",
         "years": "2014",
-        "apps": 12,
+        "apps": 8,
+        "goals": 0
+      },
+      {
+        "name": "New York Red Bulls",
+        "years": "2015–16",
+        "apps": 25,
         "goals": 2
-      },
-      {
-        "name": "Sampdoria",
-        "years": "2014–15",
-        "apps": 12,
-        "goals": 5
-      },
-      {
-        "name": "Antalyaspor",
-        "years": "2015–17",
-        "apps": 27,
-        "goals": 15
       }
     ]
   },
   "starting11": {
-    "answer": "baggio",
-    "display": "Roberto Baggio",
+    "answer": "malouda",
+    "display": "Florent Malouda",
     "match": {
-      "home": "Brazil",
+      "home": "France",
       "away": "Italy",
       "competition": "FIFA World Cup Final",
-      "venue": "Rose Bowl, Pasadena",
-      "date": "17 July 1994",
-      "wikipedia_title": "1994 FIFA World Cup Final"
+      "venue": "Olympiastadion, Berlin",
+      "date": "9 July 2006",
+      "wikipedia_title": "2006 FIFA World Cup Final"
     },
-    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
+    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
   },
   "earworm": {
-    "display": "Take On Me — a-ha",
+    "display": "Smooth Criminal — Michael Jackson",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 664107
+    "deezer_id": 4603400
   },
   "guess_the_year": {
-    "answer": 2016,
+    "answer": 2002,
     "clues": [
-      "David Bowie died just two days after releasing his final album",
-      "Voters in the UK chose to leave the EU in a referendum that shocked the world",
-      "Donald Trump won the US presidential election",
-      "Athletes competed in the first South American Olympics",
-      "A 5000-1 outsider won the Premier League"
+      "European countries began using the Euro as physical coins and notes for the first time",
+      "A coordinated bombing at a Bali tourist resort killed 202 people, mostly young backpackers",
+      "Queen Elizabeth The Queen Mother died aged 101",
+      "Eminem made his Hollywood debut in the semi-autobiographical film 8 Mile",
+      "Brazil won their fifth FIFA World Cup in Japan and South Korea"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
-    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
-    "lat": 40.7115,
-    "lng": -74.0134
+    "question": "Where the United States signed its declaration of independence from Britain",
+    "location_name": "Independence Hall, Philadelphia, Pennsylvania, USA",
+    "lat": 39.9489,
+    "lng": -75.15
   },
   "filmography": {
-    "answer": "denzel_washington",
-    "display": "Denzel Washington",
+    "answer": "orlando_bloom",
+    "display": "Orlando Bloom",
     "films": [
-      "Philadelphia",
-      "American Gangster",
-      "Man on Fire",
-      "Remember the Titans",
-      "Malcolm X",
-      "Training Day"
+      "Black Hawk Down",
+      "The Lord of the Rings: The Return of the King",
+      "Troy",
+      "Kingdom of Heaven",
+      "The Hobbit: The Battle of the Five Armies",
+      "Pirates of the Caribbean: The Curse of the Black Pearl"
     ]
   }
 }

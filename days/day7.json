@@ -1,0 +1,93 @@
+{
+  "day": 7,
+  "date": "2026-12-02",
+  "career": {
+    "answer": "wrightphillips",
+    "display": "Shaun Wright-Phillips",
+    "wikipedia_title": "Shaun Wright-Phillips",
+    "clubs": [
+      {
+        "name": "Manchester City",
+        "years": "2000–05",
+        "apps": 93,
+        "goals": 18
+      },
+      {
+        "name": "Chelsea",
+        "years": "2005–08",
+        "apps": 83,
+        "goals": 14
+      },
+      {
+        "name": "Manchester City",
+        "years": "2008–11",
+        "apps": 91,
+        "goals": 16
+      },
+      {
+        "name": "Queens Park Rangers",
+        "years": "2011–14",
+        "apps": 68,
+        "goals": 8
+      },
+      {
+        "name": "Bursaspor",
+        "years": "2014",
+        "apps": 8,
+        "goals": 0
+      },
+      {
+        "name": "New York Red Bulls",
+        "years": "2015–16",
+        "apps": 25,
+        "goals": 2
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "malouda",
+    "display": "Florent Malouda",
+    "match": {
+      "home": "France",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Olympiastadion, Berlin",
+      "date": "9 July 2006",
+      "wikipedia_title": "2006 FIFA World Cup Final"
+    },
+    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
+  },
+  "earworm": {
+    "display": "Smooth Criminal — Michael Jackson",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 4603400
+  },
+  "guess_the_year": {
+    "answer": 2002,
+    "clues": [
+      "European countries began using the Euro as physical coins and notes for the first time",
+      "A coordinated bombing at a Bali tourist resort killed 202 people, mostly young backpackers",
+      "Queen Elizabeth The Queen Mother died aged 101",
+      "Eminem made his Hollywood debut in the semi-autobiographical film 8 Mile",
+      "Brazil won their fifth FIFA World Cup in Japan and South Korea"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the United States signed its declaration of independence from Britain",
+    "location_name": "Independence Hall, Philadelphia, Pennsylvania, USA",
+    "lat": 39.9489,
+    "lng": -75.15
+  },
+  "filmography": {
+    "answer": "orlando_bloom",
+    "display": "Orlando Bloom",
+    "films": [
+      "Black Hawk Down",
+      "The Lord of the Rings: The Return of the King",
+      "Troy",
+      "Kingdom of Heaven",
+      "The Hobbit: The Battle of the Five Armies",
+      "Pirates of the Caribbean: The Curse of the Black Pearl"
+    ]
+  }
+}
