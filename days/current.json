@@ -1,93 +1,99 @@
 {
-  "day": 7,
-  "date": "2026-12-02",
+  "day": 8,
+  "date": "2026-12-03",
   "career": {
-    "answer": "wrightphillips",
-    "display": "Shaun Wright-Phillips",
-    "wikipedia_title": "Shaun Wright-Phillips",
+    "answer": "robinho",
+    "display": "Robinho",
+    "wikipedia_title": "Robinho",
     "clubs": [
       {
-        "name": "Manchester City",
-        "years": "2000–05",
-        "apps": 93,
-        "goals": 18
+        "name": "Santos",
+        "years": "2002–05",
+        "apps": 100,
+        "goals": 68
       },
       {
-        "name": "Chelsea",
+        "name": "Real Madrid",
         "years": "2005–08",
-        "apps": 83,
+        "apps": 97,
+        "goals": 35
+      },
+      {
+        "name": "Manchester City",
+        "years": "2008–10",
+        "apps": 41,
         "goals": 14
       },
       {
-        "name": "Manchester City",
-        "years": "2008–11",
-        "apps": 91,
-        "goals": 16
+        "name": "AC Milan",
+        "years": "2010–14",
+        "apps": 87,
+        "goals": 25
       },
       {
-        "name": "Queens Park Rangers",
-        "years": "2011–14",
-        "apps": 68,
-        "goals": 8
+        "name": "Santos",
+        "years": "2014–15",
+        "apps": 43,
+        "goals": 14
       },
       {
-        "name": "Bursaspor",
-        "years": "2014",
-        "apps": 8,
-        "goals": 0
-      },
-      {
-        "name": "New York Red Bulls",
+        "name": "Atlético Mineiro",
         "years": "2015–16",
-        "apps": 25,
-        "goals": 2
+        "apps": 30,
+        "goals": 13
+      },
+      {
+        "name": "Sivasspor",
+        "years": "2017–18",
+        "apps": 38,
+        "goals": 13
       }
     ]
   },
   "starting11": {
-    "answer": "malouda",
-    "display": "Florent Malouda",
+    "answer": "isco",
+    "display": "Isco",
     "match": {
-      "home": "France",
-      "away": "Italy",
-      "competition": "FIFA World Cup Final",
-      "venue": "Olympiastadion, Berlin",
-      "date": "9 July 2006",
-      "wikipedia_title": "2006 FIFA World Cup Final"
+      "home": "Real Madrid",
+      "away": "Liverpool",
+      "competition": "UEFA Champions League Final",
+      "venue": "NSC Olimpiyskiy, Kyiv",
+      "date": "26 May 2018",
+      "wikipedia_title": "2018 UEFA Champions League Final"
     },
-    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
+    "lineup_hint": "Real Madrid: Navas; Carvajal, Varane, Ramos, Marcelo; Casemiro, Kroos, Modric; Isco, Benzema, Asensio"
   },
   "earworm": {
-    "display": "Smooth Criminal — Michael Jackson",
+    "display": "Dog Days Are Over — Florence + The Machine",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 4603400
+    "deezer_id": 7561790
   },
   "guess_the_year": {
-    "answer": 2002,
+    "answer": 2004,
     "clues": [
-      "European countries began using the Euro as physical coins and notes for the first time",
-      "A coordinated bombing at a Bali tourist resort killed 202 people, mostly young backpackers",
-      "Queen Elizabeth The Queen Mother died aged 101",
-      "Eminem made his Hollywood debut in the semi-autobiographical film 8 Mile",
-      "Brazil won their fifth FIFA World Cup in Japan and South Korea"
+      "A social network launched for Harvard students that changed the world",
+      "Nearly 200 people were killed in coordinated train bombings in Madrid",
+      "A Super Bowl halftime show caused the biggest broadcast controversy in US history",
+      "The highest-grossing film starred a talking donkey and a lovable ogre",
+      "Greece pulled off the biggest upset in European Championship history"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the United States signed its declaration of independence from Britain",
-    "location_name": "Independence Hall, Philadelphia, Pennsylvania, USA",
-    "lat": 39.9489,
-    "lng": -75.15
+    "question": "Where the bullet that started the First World War was fired",
+    "location_name": "Latin Bridge, Sarajevo, Bosnia and Herzegovina",
+    "lat": 43.858,
+    "lng": 18.4322
   },
   "filmography": {
-    "answer": "orlando_bloom",
-    "display": "Orlando Bloom",
+    "answer": "brad_pitt",
+    "display": "Brad Pitt",
     "films": [
-      "Black Hawk Down",
-      "The Lord of the Rings: The Return of the King",
-      "Troy",
-      "Kingdom of Heaven",
-      "The Hobbit: The Battle of the Five Armies",
-      "Pirates of the Caribbean: The Curse of the Black Pearl"
+      "Babel",
+      "Ocean's Eleven",
+      "Snatch",
+      "Inglourious Basterds",
+      "Moneyball",
+      "Fight Club"
     ]
   }
 }

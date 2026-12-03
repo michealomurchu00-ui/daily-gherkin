@@ -1,0 +1,99 @@
+{
+  "day": 8,
+  "date": "2026-12-03",
+  "career": {
+    "answer": "robinho",
+    "display": "Robinho",
+    "wikipedia_title": "Robinho",
+    "clubs": [
+      {
+        "name": "Santos",
+        "years": "2002–05",
+        "apps": 100,
+        "goals": 68
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2005–08",
+        "apps": 97,
+        "goals": 35
+      },
+      {
+        "name": "Manchester City",
+        "years": "2008–10",
+        "apps": 41,
+        "goals": 14
+      },
+      {
+        "name": "AC Milan",
+        "years": "2010–14",
+        "apps": 87,
+        "goals": 25
+      },
+      {
+        "name": "Santos",
+        "years": "2014–15",
+        "apps": 43,
+        "goals": 14
+      },
+      {
+        "name": "Atlético Mineiro",
+        "years": "2015–16",
+        "apps": 30,
+        "goals": 13
+      },
+      {
+        "name": "Sivasspor",
+        "years": "2017–18",
+        "apps": 38,
+        "goals": 13
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "isco",
+    "display": "Isco",
+    "match": {
+      "home": "Real Madrid",
+      "away": "Liverpool",
+      "competition": "UEFA Champions League Final",
+      "venue": "NSC Olimpiyskiy, Kyiv",
+      "date": "26 May 2018",
+      "wikipedia_title": "2018 UEFA Champions League Final"
+    },
+    "lineup_hint": "Real Madrid: Navas; Carvajal, Varane, Ramos, Marcelo; Casemiro, Kroos, Modric; Isco, Benzema, Asensio"
+  },
+  "earworm": {
+    "display": "Dog Days Are Over — Florence + The Machine",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 7561790
+  },
+  "guess_the_year": {
+    "answer": 2004,
+    "clues": [
+      "A social network launched for Harvard students that changed the world",
+      "Nearly 200 people were killed in coordinated train bombings in Madrid",
+      "A Super Bowl halftime show caused the biggest broadcast controversy in US history",
+      "The highest-grossing film starred a talking donkey and a lovable ogre",
+      "Greece pulled off the biggest upset in European Championship history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the bullet that started the First World War was fired",
+    "location_name": "Latin Bridge, Sarajevo, Bosnia and Herzegovina",
+    "lat": 43.858,
+    "lng": 18.4322
+  },
+  "filmography": {
+    "answer": "brad_pitt",
+    "display": "Brad Pitt",
+    "films": [
+      "Babel",
+      "Ocean's Eleven",
+      "Snatch",
+      "Inglourious Basterds",
+      "Moneyball",
+      "Fight Club"
+    ]
+  }
+}
