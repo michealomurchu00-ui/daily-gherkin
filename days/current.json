@@ -1,87 +1,99 @@
 {
-  "day": 9,
-  "date": "2026-12-04",
+  "day": 10,
+  "date": "2026-12-05",
   "career": {
-    "answer": "owen",
-    "display": "Michael Owen",
-    "wikipedia_title": "Michael Owen",
+    "answer": "okocha",
+    "display": "Jay-Jay Okocha",
+    "wikipedia_title": "Austin Okocha",
     "clubs": [
       {
-        "name": "Liverpool",
-        "years": "1996–04",
-        "apps": 297,
-        "goals": 158
+        "name": "Enugu Rangers",
+        "years": "1990–93",
+        "apps": 38,
+        "goals": 8
       },
       {
-        "name": "Real Madrid",
-        "years": "2004–05",
-        "apps": 36,
-        "goals": 13
+        "name": "Borussia Frankfurt",
+        "years": "1993–96",
+        "apps": 68,
+        "goals": 18
       },
       {
-        "name": "Newcastle United",
-        "years": "2005–09",
-        "apps": 71,
-        "goals": 26
+        "name": "Fenerbahçe",
+        "years": "1996–98",
+        "apps": 53,
+        "goals": 15
       },
       {
-        "name": "Manchester United",
-        "years": "2009–12",
-        "apps": 52,
-        "goals": 17
+        "name": "Paris Saint-Germain",
+        "years": "1998–02",
+        "apps": 142,
+        "goals": 27
       },
       {
-        "name": "Stoke City",
-        "years": "2012–13",
-        "apps": 31,
-        "goals": 4
+        "name": "Bolton Wanderers",
+        "years": "2002–06",
+        "apps": 99,
+        "goals": 14
+      },
+      {
+        "name": "Hull City",
+        "years": "2006–07",
+        "apps": 12,
+        "goals": 0
+      },
+      {
+        "name": "Al-Ahli Doha",
+        "years": "2007–08",
+        "apps": 10,
+        "goals": 2
       }
     ]
   },
   "starting11": {
-    "answer": "xabi_alonso",
-    "display": "Xabi Alonso",
+    "answer": "kuyt",
+    "display": "Dirk Kuyt",
     "match": {
-      "home": "Liverpool",
-      "away": "AC Milan",
-      "competition": "UEFA Champions League Final",
-      "venue": "Atatürk Olympic Stadium, Istanbul",
-      "date": "25 May 2005",
-      "wikipedia_title": "2005 UEFA Champions League Final"
+      "home": "Spain",
+      "away": "Netherlands",
+      "competition": "FIFA World Cup Final",
+      "venue": "Soccer City, Johannesburg",
+      "date": "11 July 2010",
+      "wikipedia_title": "2010 FIFA World Cup Final"
     },
-    "lineup_hint": "Liverpool: Dudek; Finnan, Carragher, Hyypiä, Traore; Gerrard, Alonso, Hamann; Kewell, Baros, Riise"
+    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
   },
   "earworm": {
-    "display": "Rolling in the Deep — Adele",
+    "display": "Crazy — Gnarls Barkley",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 1174602992
+    "deezer_id": 2752209141
   },
   "guess_the_year": {
-    "answer": 2008,
+    "answer": 2006,
     "clues": [
-      "The collapse of Lehman Brothers triggered the worst global financial crisis since the 1930s",
-      "Heath Ledger died before audiences even saw his most iconic performance",
-      "Barack Obama became the first Black president of the United States",
-      "The world's most watched sporting event was held in a stadium nicknamed The Bird's Nest",
-      "Spain won their first major tournament in 44 years"
+      "Astronomers voted to strip Pluto of its planetary status after 76 years",
+      "Twitter launched and would reshape how news and politics worked",
+      "Saddam Hussein was executed by hanging, 56 days after sentencing",
+      "The World Cup final ended in one of sport's most infamous moments",
+      "Italy lifted the World Cup despite their captain's act of madness in the final"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Apollo 11 launched on its journey to the moon in 1969",
-    "location_name": "Launch Complex 39A, Kennedy Space Center, Cape Canaveral, Florida, USA",
-    "lat": 28.608,
-    "lng": -80.6042
+    "question": "Where the first iPhone was unveiled to the world by Steve Jobs",
+    "location_name": "Moscone Center, San Francisco, California, USA",
+    "lat": 37.7836,
+    "lng": -122.4005
   },
   "filmography": {
-    "answer": "anthony_hopkins",
-    "display": "Anthony Hopkins",
+    "answer": "jamie_foxx",
+    "display": "Jamie Foxx",
     "films": [
-      "Thor",
-      "The Mask of Zorro",
-      "Red Dragon",
-      "The Two Popes",
-      "The Father",
-      "The Silence of the Lambs"
+      "Horrible Bosses",
+      "The Amazing Spider-Man 2",
+      "Baby Driver",
+      "Miami Vice",
+      "Collateral",
+      "Django Unchained"
     ]
   }
 }
