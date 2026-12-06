@@ -1,0 +1,117 @@
+{
+  "day": 11,
+  "date": "2026-12-06",
+  "career": {
+    "answer": "ibrahimovic",
+    "display": "Zlatan Ibrahimović",
+    "wikipedia_title": "Zlatan Ibrahimović",
+    "clubs": [
+      {
+        "name": "Malmö FF",
+        "years": "1999–01",
+        "apps": 40,
+        "goals": 16
+      },
+      {
+        "name": "Ajax",
+        "years": "2001–04",
+        "apps": 74,
+        "goals": 35
+      },
+      {
+        "name": "Juventus",
+        "years": "2004–06",
+        "apps": 70,
+        "goals": 23
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2006–09",
+        "apps": 88,
+        "goals": 57
+      },
+      {
+        "name": "Barcelona",
+        "years": "2009–10",
+        "apps": 29,
+        "goals": 16
+      },
+      {
+        "name": "AC Milan",
+        "years": "2010–12",
+        "apps": 61,
+        "goals": 42
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "years": "2012–16",
+        "apps": 122,
+        "goals": 113
+      },
+      {
+        "name": "Manchester United",
+        "years": "2016–18",
+        "apps": 33,
+        "goals": 17
+      },
+      {
+        "name": "LA Galaxy",
+        "years": "2018–19",
+        "apps": 52,
+        "goals": 52
+      },
+      {
+        "name": "AC Milan",
+        "years": "2020–23",
+        "apps": 53,
+        "goals": 28
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "renato_sanches",
+    "display": "Renato Sanches",
+    "match": {
+      "home": "Portugal",
+      "away": "France",
+      "competition": "UEFA European Championship Final",
+      "venue": "Stade de France, Paris",
+      "date": "10 July 2016",
+      "wikipedia_title": "UEFA Euro 2016 Final"
+    },
+    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
+  },
+  "earworm": {
+    "display": "Get Lucky — Daft Punk",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 67238735
+  },
+  "guess_the_year": {
+    "answer": 1998,
+    "clues": [
+      "Two Stanford students filed paperwork for a search engine that would change the internet",
+      "Bill Clinton faced impeachment over a scandal involving an intern",
+      "Titanic swept the Academy Awards",
+      "Apple launched the iMac in a range of candy colours",
+      "The host nation lifted the FIFA World Cup for the first time"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where a Roman city was buried under volcanic ash and preserved for 2,000 years",
+    "location_name": "Pompeii, Campania, Italy",
+    "lat": 40.7462,
+    "lng": 14.4989
+  },
+  "filmography": {
+    "answer": "joaquin_phoenix",
+    "display": "Joaquin Phoenix",
+    "films": [
+      "To Die For",
+      "Signs",
+      "Her",
+      "Gladiator",
+      "Napoleon",
+      "Joker"
+    ]
+  }
+}
