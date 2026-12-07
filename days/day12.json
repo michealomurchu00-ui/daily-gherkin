@@ -1,0 +1,111 @@
+{
+  "day": 12,
+  "date": "2026-12-07",
+  "career": {
+    "answer": "veron",
+    "display": "Juan Sebastián Verón",
+    "wikipedia_title": "Juan Sebastián Verón",
+    "clubs": [
+      {
+        "name": "Estudiantes",
+        "years": "1992–96",
+        "apps": 41,
+        "goals": 5
+      },
+      {
+        "name": "Boca Juniors",
+        "years": "1996–97",
+        "apps": 25,
+        "goals": 5
+      },
+      {
+        "name": "Sampdoria",
+        "years": "1997–98",
+        "apps": 36,
+        "goals": 8
+      },
+      {
+        "name": "Parma",
+        "years": "1998–99",
+        "apps": 60,
+        "goals": 12
+      },
+      {
+        "name": "Lazio",
+        "years": "1999–01",
+        "apps": 73,
+        "goals": 25
+      },
+      {
+        "name": "Manchester United",
+        "years": "2001–03",
+        "apps": 51,
+        "goals": 11
+      },
+      {
+        "name": "Chelsea",
+        "years": "2003–04",
+        "apps": 14,
+        "goals": 5
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2004–06",
+        "apps": 60,
+        "goals": 14
+      },
+      {
+        "name": "Estudiantes",
+        "years": "2006–14",
+        "apps": 103,
+        "goals": 16
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "fabregas",
+    "display": "Cesc Fàbregas",
+    "match": {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "competition": "FA Cup Final",
+      "venue": "Millennium Stadium, Cardiff",
+      "date": "21 May 2005",
+      "wikipedia_title": "2005 FA Cup Final"
+    },
+    "lineup_hint": "Arsenal: Lehmann; Lauren, Touré, Senderos, Cole; Ljungberg, Fàbregas, Vieira, Pires; Bergkamp, Reyes"
+  },
+  "earworm": {
+    "display": "Africa — Toto",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 1079668
+  },
+  "guess_the_year": {
+    "answer": 2012,
+    "clues": [
+      "Whitney Houston was found dead in a Beverly Hills hotel bathtub",
+      "Felix Baumgartner jumped from the edge of space and broke the sound barrier",
+      "A film franchise ended with its hero battling a masked villain in a sewer",
+      "The world's greatest sporting event came to Great Britain for the first time in 64 years",
+      "A London club became European champions by beating Bayern Munich on penalties"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Cristiano Ronaldo was born",
+    "location_name": "Funchal, Madeira, Portugal",
+    "lat": 32.6669,
+    "lng": -16.9241
+  },
+  "filmography": {
+    "answer": "morgan_freeman",
+    "display": "Morgan Freeman",
+    "films": [
+      "Batman Begins",
+      "Now You See Me",
+      "Million Dollar Baby",
+      "Bruce Almighty",
+      "Se7en",
+      "The Shawshank Redemption"
+    ]
+  }
+}

@@ -1,117 +1,111 @@
 {
-  "day": 11,
-  "date": "2026-12-06",
+  "day": 12,
+  "date": "2026-12-07",
   "career": {
-    "answer": "ibrahimovic",
-    "display": "Zlatan Ibrahimović",
-    "wikipedia_title": "Zlatan Ibrahimović",
+    "answer": "veron",
+    "display": "Juan Sebastián Verón",
+    "wikipedia_title": "Juan Sebastián Verón",
     "clubs": [
       {
-        "name": "Malmö FF",
+        "name": "Estudiantes",
+        "years": "1992–96",
+        "apps": 41,
+        "goals": 5
+      },
+      {
+        "name": "Boca Juniors",
+        "years": "1996–97",
+        "apps": 25,
+        "goals": 5
+      },
+      {
+        "name": "Sampdoria",
+        "years": "1997–98",
+        "apps": 36,
+        "goals": 8
+      },
+      {
+        "name": "Parma",
+        "years": "1998–99",
+        "apps": 60,
+        "goals": 12
+      },
+      {
+        "name": "Lazio",
         "years": "1999–01",
-        "apps": 40,
-        "goals": 16
-      },
-      {
-        "name": "Ajax",
-        "years": "2001–04",
-        "apps": 74,
-        "goals": 35
-      },
-      {
-        "name": "Juventus",
-        "years": "2004–06",
-        "apps": 70,
-        "goals": 23
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2006–09",
-        "apps": 88,
-        "goals": 57
-      },
-      {
-        "name": "Barcelona",
-        "years": "2009–10",
-        "apps": 29,
-        "goals": 16
-      },
-      {
-        "name": "AC Milan",
-        "years": "2010–12",
-        "apps": 61,
-        "goals": 42
-      },
-      {
-        "name": "Paris Saint-Germain",
-        "years": "2012–16",
-        "apps": 122,
-        "goals": 113
+        "apps": 73,
+        "goals": 25
       },
       {
         "name": "Manchester United",
-        "years": "2016–18",
-        "apps": 33,
-        "goals": 17
+        "years": "2001–03",
+        "apps": 51,
+        "goals": 11
       },
       {
-        "name": "LA Galaxy",
-        "years": "2018–19",
-        "apps": 52,
-        "goals": 52
+        "name": "Chelsea",
+        "years": "2003–04",
+        "apps": 14,
+        "goals": 5
       },
       {
-        "name": "AC Milan",
-        "years": "2020–23",
-        "apps": 53,
-        "goals": 28
+        "name": "Inter Milan",
+        "years": "2004–06",
+        "apps": 60,
+        "goals": 14
+      },
+      {
+        "name": "Estudiantes",
+        "years": "2006–14",
+        "apps": 103,
+        "goals": 16
       }
     ]
   },
   "starting11": {
-    "answer": "renato_sanches",
-    "display": "Renato Sanches",
+    "answer": "fabregas",
+    "display": "Cesc Fàbregas",
     "match": {
-      "home": "Portugal",
-      "away": "France",
-      "competition": "UEFA European Championship Final",
-      "venue": "Stade de France, Paris",
-      "date": "10 July 2016",
-      "wikipedia_title": "UEFA Euro 2016 Final"
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "competition": "FA Cup Final",
+      "venue": "Millennium Stadium, Cardiff",
+      "date": "21 May 2005",
+      "wikipedia_title": "2005 FA Cup Final"
     },
-    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
+    "lineup_hint": "Arsenal: Lehmann; Lauren, Touré, Senderos, Cole; Ljungberg, Fàbregas, Vieira, Pires; Bergkamp, Reyes"
   },
   "earworm": {
-    "display": "Get Lucky — Daft Punk",
+    "display": "Africa — Toto",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 67238735
+    "deezer_id": 1079668
   },
   "guess_the_year": {
-    "answer": 1998,
+    "answer": 2012,
     "clues": [
-      "Two Stanford students filed paperwork for a search engine that would change the internet",
-      "Bill Clinton faced impeachment over a scandal involving an intern",
-      "Titanic swept the Academy Awards",
-      "Apple launched the iMac in a range of candy colours",
-      "The host nation lifted the FIFA World Cup for the first time"
+      "Whitney Houston was found dead in a Beverly Hills hotel bathtub",
+      "Felix Baumgartner jumped from the edge of space and broke the sound barrier",
+      "A film franchise ended with its hero battling a masked villain in a sewer",
+      "The world's greatest sporting event came to Great Britain for the first time in 64 years",
+      "A London club became European champions by beating Bayern Munich on penalties"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where a Roman city was buried under volcanic ash and preserved for 2,000 years",
-    "location_name": "Pompeii, Campania, Italy",
-    "lat": 40.7462,
-    "lng": 14.4989
+    "question": "Where Cristiano Ronaldo was born",
+    "location_name": "Funchal, Madeira, Portugal",
+    "lat": 32.6669,
+    "lng": -16.9241
   },
   "filmography": {
-    "answer": "joaquin_phoenix",
-    "display": "Joaquin Phoenix",
+    "answer": "morgan_freeman",
+    "display": "Morgan Freeman",
     "films": [
-      "To Die For",
-      "Signs",
-      "Her",
-      "Gladiator",
-      "Napoleon",
-      "Joker"
+      "Batman Begins",
+      "Now You See Me",
+      "Million Dollar Baby",
+      "Bruce Almighty",
+      "Se7en",
+      "The Shawshank Redemption"
     ]
   }
 }
