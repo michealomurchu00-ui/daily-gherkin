@@ -1,0 +1,111 @@
+{
+  "day": 13,
+  "date": "2026-12-08",
+  "career": {
+    "answer": "drogba",
+    "display": "Didier Drogba",
+    "wikipedia_title": "Didier Drogba",
+    "clubs": [
+      {
+        "name": "Le Mans",
+        "years": "1998–02",
+        "apps": 45,
+        "goals": 7
+      },
+      {
+        "name": "Gueugnon",
+        "years": "2002–03",
+        "apps": 45,
+        "goals": 14
+      },
+      {
+        "name": "Marseille",
+        "years": "2003–04",
+        "apps": 88,
+        "goals": 32
+      },
+      {
+        "name": "Chelsea",
+        "years": "2004–12",
+        "apps": 254,
+        "goals": 100
+      },
+      {
+        "name": "Shanghai Shenhua",
+        "years": "2012",
+        "apps": 11,
+        "goals": 8
+      },
+      {
+        "name": "Galatasaray",
+        "years": "2012–13",
+        "apps": 22,
+        "goals": 9
+      },
+      {
+        "name": "Chelsea",
+        "years": "2014–15",
+        "apps": 18,
+        "goals": 4
+      },
+      {
+        "name": "Montréal Impact",
+        "years": "2015",
+        "apps": 11,
+        "goals": 5
+      },
+      {
+        "name": "Phoenix Rising",
+        "years": "2017",
+        "apps": 10,
+        "goals": 5
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "pjanic",
+    "display": "Miralem Pjanić",
+    "match": {
+      "home": "Juventus",
+      "away": "Real Madrid",
+      "competition": "UEFA Champions League Final",
+      "venue": "National Stadium, Cardiff",
+      "date": "3 June 2017",
+      "wikipedia_title": "2017 UEFA Champions League Final"
+    },
+    "lineup_hint": "Juventus: Buffon; Dani Alves, Bonucci, Chiellini, Alex Sandro; Pjanić, Khedira; Cuadrado, Dybala, Mandžukić; Higuaín"
+  },
+  "earworm": {
+    "display": "Pumped Up Kicks — Foster the People",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 15546830
+  },
+  "guess_the_year": {
+    "answer": 2007,
+    "clues": [
+      "Steve Jobs unveiled a device with no physical keyboard that changed how humans communicate",
+      "The Virginia Tech shooting killed 32 students and staff, the deadliest campus shooting in US history",
+      "Harry Potter and the Deathly Hallows sold 11 million copies in its first day",
+      "Barry Bonds broke the all-time Major League Baseball home run record amid controversy",
+      "David Beckham left Real Madrid for the LA Galaxy, shocking the football world"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Pablo Escobar was shot dead on a rooftop while trying to escape capture",
+    "location_name": "Los Olivos, Medellín, Colombia",
+    "lat": 6.2518,
+    "lng": -75.5636
+  },
+  "filmography": {
+    "answer": "nicole_kidman",
+    "display": "Nicole Kidman",
+    "films": [
+      "Batman Forever",
+      "Aquaman",
+      "Days of Thunder",
+      "The Others",
+      "Eyes Wide Shut",
+      "Moulin Rouge!"
+    ]
+  }
+}

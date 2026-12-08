@@ -1,111 +1,111 @@
 {
-  "day": 12,
-  "date": "2026-12-07",
+  "day": 13,
+  "date": "2026-12-08",
   "career": {
-    "answer": "veron",
-    "display": "Juan Sebastián Verón",
-    "wikipedia_title": "Juan Sebastián Verón",
+    "answer": "drogba",
+    "display": "Didier Drogba",
+    "wikipedia_title": "Didier Drogba",
     "clubs": [
       {
-        "name": "Estudiantes",
-        "years": "1992–96",
-        "apps": 41,
-        "goals": 5
+        "name": "Le Mans",
+        "years": "1998–02",
+        "apps": 45,
+        "goals": 7
       },
       {
-        "name": "Boca Juniors",
-        "years": "1996–97",
-        "apps": 25,
-        "goals": 5
-      },
-      {
-        "name": "Sampdoria",
-        "years": "1997–98",
-        "apps": 36,
-        "goals": 8
-      },
-      {
-        "name": "Parma",
-        "years": "1998–99",
-        "apps": 60,
-        "goals": 12
-      },
-      {
-        "name": "Lazio",
-        "years": "1999–01",
-        "apps": 73,
-        "goals": 25
-      },
-      {
-        "name": "Manchester United",
-        "years": "2001–03",
-        "apps": 51,
-        "goals": 11
-      },
-      {
-        "name": "Chelsea",
-        "years": "2003–04",
-        "apps": 14,
-        "goals": 5
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2004–06",
-        "apps": 60,
+        "name": "Gueugnon",
+        "years": "2002–03",
+        "apps": 45,
         "goals": 14
       },
       {
-        "name": "Estudiantes",
-        "years": "2006–14",
-        "apps": 103,
-        "goals": 16
+        "name": "Marseille",
+        "years": "2003–04",
+        "apps": 88,
+        "goals": 32
+      },
+      {
+        "name": "Chelsea",
+        "years": "2004–12",
+        "apps": 254,
+        "goals": 100
+      },
+      {
+        "name": "Shanghai Shenhua",
+        "years": "2012",
+        "apps": 11,
+        "goals": 8
+      },
+      {
+        "name": "Galatasaray",
+        "years": "2012–13",
+        "apps": 22,
+        "goals": 9
+      },
+      {
+        "name": "Chelsea",
+        "years": "2014–15",
+        "apps": 18,
+        "goals": 4
+      },
+      {
+        "name": "Montréal Impact",
+        "years": "2015",
+        "apps": 11,
+        "goals": 5
+      },
+      {
+        "name": "Phoenix Rising",
+        "years": "2017",
+        "apps": 10,
+        "goals": 5
       }
     ]
   },
   "starting11": {
-    "answer": "fabregas",
-    "display": "Cesc Fàbregas",
+    "answer": "pjanic",
+    "display": "Miralem Pjanić",
     "match": {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "competition": "FA Cup Final",
-      "venue": "Millennium Stadium, Cardiff",
-      "date": "21 May 2005",
-      "wikipedia_title": "2005 FA Cup Final"
+      "home": "Juventus",
+      "away": "Real Madrid",
+      "competition": "UEFA Champions League Final",
+      "venue": "National Stadium, Cardiff",
+      "date": "3 June 2017",
+      "wikipedia_title": "2017 UEFA Champions League Final"
     },
-    "lineup_hint": "Arsenal: Lehmann; Lauren, Touré, Senderos, Cole; Ljungberg, Fàbregas, Vieira, Pires; Bergkamp, Reyes"
+    "lineup_hint": "Juventus: Buffon; Dani Alves, Bonucci, Chiellini, Alex Sandro; Pjanić, Khedira; Cuadrado, Dybala, Mandžukić; Higuaín"
   },
   "earworm": {
-    "display": "Africa — Toto",
+    "display": "Pumped Up Kicks — Foster the People",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 1079668
+    "deezer_id": 15546830
   },
   "guess_the_year": {
-    "answer": 2012,
+    "answer": 2007,
     "clues": [
-      "Whitney Houston was found dead in a Beverly Hills hotel bathtub",
-      "Felix Baumgartner jumped from the edge of space and broke the sound barrier",
-      "A film franchise ended with its hero battling a masked villain in a sewer",
-      "The world's greatest sporting event came to Great Britain for the first time in 64 years",
-      "A London club became European champions by beating Bayern Munich on penalties"
+      "Steve Jobs unveiled a device with no physical keyboard that changed how humans communicate",
+      "The Virginia Tech shooting killed 32 students and staff, the deadliest campus shooting in US history",
+      "Harry Potter and the Deathly Hallows sold 11 million copies in its first day",
+      "Barry Bonds broke the all-time Major League Baseball home run record amid controversy",
+      "David Beckham left Real Madrid for the LA Galaxy, shocking the football world"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Cristiano Ronaldo was born",
-    "location_name": "Funchal, Madeira, Portugal",
-    "lat": 32.6669,
-    "lng": -16.9241
+    "question": "Where Pablo Escobar was shot dead on a rooftop while trying to escape capture",
+    "location_name": "Los Olivos, Medellín, Colombia",
+    "lat": 6.2518,
+    "lng": -75.5636
   },
   "filmography": {
-    "answer": "morgan_freeman",
-    "display": "Morgan Freeman",
+    "answer": "nicole_kidman",
+    "display": "Nicole Kidman",
     "films": [
-      "Batman Begins",
-      "Now You See Me",
-      "Million Dollar Baby",
-      "Bruce Almighty",
-      "Se7en",
-      "The Shawshank Redemption"
+      "Batman Forever",
+      "Aquaman",
+      "Days of Thunder",
+      "The Others",
+      "Eyes Wide Shut",
+      "Moulin Rouge!"
     ]
   }
 }
