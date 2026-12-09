@@ -1,0 +1,93 @@
+{
+  "day": 14,
+  "date": "2026-12-09",
+  "career": {
+    "answer": "makelele",
+    "display": "Claude Makélélé",
+    "wikipedia_title": "Claude Makélélé",
+    "clubs": [
+      {
+        "name": "Nantes",
+        "years": "1992–97",
+        "apps": 84,
+        "goals": 4
+      },
+      {
+        "name": "Marseille",
+        "years": "1997–98",
+        "apps": 60,
+        "goals": 2
+      },
+      {
+        "name": "Celta Vigo",
+        "years": "1998–00",
+        "apps": 37,
+        "goals": 0
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2000–03",
+        "apps": 107,
+        "goals": 0
+      },
+      {
+        "name": "Chelsea",
+        "years": "2003–08",
+        "apps": 144,
+        "goals": 0
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "years": "2008–11",
+        "apps": 84,
+        "goals": 1
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "mata",
+    "display": "Juan Mata",
+    "match": {
+      "home": "Chelsea",
+      "away": "Bayern Munich",
+      "competition": "UEFA Champions League Final",
+      "venue": "Allianz Arena, Munich",
+      "date": "19 May 2012",
+      "wikipedia_title": "2012 UEFA Champions League Final"
+    },
+    "lineup_hint": "Chelsea: Čech; Bosingwa, Cahill, Terry, Cole; Ramires, Mikel, Lampard, Mata; Torres, Drogba"
+  },
+  "earworm": {
+    "display": "Superstition — Stevie Wonder",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 596034702
+  },
+  "guess_the_year": {
+    "answer": 2019,
+    "clues": [
+      "Notre Dame Cathedral was devastated by a fire watched live by millions",
+      "Game of Thrones ended to a divisive reaction from fans",
+      "Boeing grounded its 737 Max model after two fatal crashes",
+      "Avengers: Endgame became the highest-grossing superhero film ever made",
+      "Liverpool ended a 14-year wait for a European Cup"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the first Olympic Games was held",
+    "location_name": "Ancient Olympia, Elis, Greece",
+    "lat": 37.6388,
+    "lng": 21.63
+  },
+  "filmography": {
+    "answer": "russell_crowe",
+    "display": "Russell Crowe",
+    "films": [
+      "Thor: Love and Thunder",
+      "Man of Steel",
+      "L.A. Confidential",
+      "Les Misérables",
+      "A Beautiful Mind",
+      "Gladiator"
+    ]
+  }
+}
