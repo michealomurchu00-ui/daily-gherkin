@@ -1,93 +1,99 @@
 {
-  "day": 14,
-  "date": "2026-12-09",
+  "day": 15,
+  "date": "2026-12-10",
   "career": {
-    "answer": "makelele",
-    "display": "Claude Makélélé",
-    "wikipedia_title": "Claude Makélélé",
+    "answer": "vieira",
+    "display": "Patrick Vieira",
+    "wikipedia_title": "Patrick Vieira",
     "clubs": [
       {
-        "name": "Nantes",
-        "years": "1992–97",
-        "apps": 84,
+        "name": "Cannes",
+        "years": "1993–95",
+        "apps": 10,
+        "goals": 0
+      },
+      {
+        "name": "AC Milan",
+        "years": "1995–96",
+        "apps": 2,
+        "goals": 0
+      },
+      {
+        "name": "Arsenal",
+        "years": "1996–05",
+        "apps": 279,
+        "goals": 33
+      },
+      {
+        "name": "Juventus",
+        "years": "2005–06",
+        "apps": 55,
         "goals": 4
       },
       {
-        "name": "Marseille",
-        "years": "1997–98",
-        "apps": 60,
-        "goals": 2
+        "name": "Inter Milan",
+        "years": "2006–10",
+        "apps": 89,
+        "goals": 9
       },
       {
-        "name": "Celta Vigo",
-        "years": "1998–00",
-        "apps": 37,
-        "goals": 0
+        "name": "Manchester City",
+        "years": "2010–11",
+        "apps": 100,
+        "goals": 5
       },
       {
-        "name": "Real Madrid",
-        "years": "2000–03",
-        "apps": 107,
-        "goals": 0
-      },
-      {
-        "name": "Chelsea",
-        "years": "2003–08",
-        "apps": 144,
-        "goals": 0
-      },
-      {
-        "name": "Paris Saint-Germain",
-        "years": "2008–11",
-        "apps": 84,
-        "goals": 1
+        "name": "New York Red Bulls",
+        "years": "2010–11",
+        "apps": 100,
+        "goals": 6
       }
     ]
   },
   "starting11": {
-    "answer": "mata",
-    "display": "Juan Mata",
+    "answer": "sheringham",
+    "display": "Teddy Sheringham",
     "match": {
-      "home": "Chelsea",
+      "home": "Manchester United",
       "away": "Bayern Munich",
       "competition": "UEFA Champions League Final",
-      "venue": "Allianz Arena, Munich",
-      "date": "19 May 2012",
-      "wikipedia_title": "2012 UEFA Champions League Final"
+      "venue": "Camp Nou, Barcelona",
+      "date": "26 May 1999",
+      "wikipedia_title": "1999 UEFA Champions League Final"
     },
-    "lineup_hint": "Chelsea: Čech; Bosingwa, Cahill, Terry, Cole; Ramires, Mikel, Lampard, Mata; Torres, Drogba"
+    "lineup_hint": "Man Utd: Schmeichel; G. Neville, Johnsen, Stam, Irwin; Beckham, Butt, Blomqvist, Giggs; Cole, Sheringham"
   },
   "earworm": {
-    "display": "Superstition — Stevie Wonder",
+    "display": "Semi-Charmed Life — Third Eye Blind",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 596034702
+    "deezer_id": 366916761
   },
   "guess_the_year": {
-    "answer": 2019,
+    "answer": 2014,
     "clues": [
-      "Notre Dame Cathedral was devastated by a fire watched live by millions",
-      "Game of Thrones ended to a divisive reaction from fans",
-      "Boeing grounded its 737 Max model after two fatal crashes",
-      "Avengers: Endgame became the highest-grossing superhero film ever made",
-      "Liverpool ended a 14-year wait for a European Cup"
+      "Malaysia Airlines flight MH370 disappeared with 239 people on board and was never found",
+      "Robin Williams died by suicide, shocking the world",
+      "Russia seized Crimea, triggering international condemnation",
+      "The Ice Bucket Challenge raised over $115 million for ALS charity",
+      "Germany humiliated the host nation Brazil 7-1 in the World Cup semi-final"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the first Olympic Games was held",
-    "location_name": "Ancient Olympia, Elis, Greece",
-    "lat": 37.6388,
-    "lng": 21.63
+    "question": "Where Princess Diana died in a car crash in the early hours of 31 August 1997",
+    "location_name": "Pont de l'Alma tunnel, Paris, France",
+    "lat": 48.8637,
+    "lng": 2.3022
   },
   "filmography": {
-    "answer": "russell_crowe",
-    "display": "Russell Crowe",
+    "answer": "idris_elba",
+    "display": "Idris Elba",
     "films": [
-      "Thor: Love and Thunder",
-      "Man of Steel",
-      "L.A. Confidential",
-      "Les Misérables",
-      "A Beautiful Mind",
-      "Gladiator"
+      "The Jungle Book",
+      "Star Trek Beyond",
+      "Fast & Furious Presents: Hobbs & Shaw",
+      "The Suicide Squad",
+      "Prometheus",
+      "Thor"
     ]
   }
 }
