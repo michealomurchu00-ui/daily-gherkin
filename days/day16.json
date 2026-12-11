@@ -1,0 +1,93 @@
+{
+  "day": 16,
+  "date": "2026-12-11",
+  "career": {
+    "answer": "makelele",
+    "display": "Claude Makélélé",
+    "wikipedia_title": "Claude Makélélé",
+    "clubs": [
+      {
+        "name": "Nantes",
+        "years": "1992–97",
+        "apps": 84,
+        "goals": 4
+      },
+      {
+        "name": "Marseille",
+        "years": "1997–98",
+        "apps": 60,
+        "goals": 2
+      },
+      {
+        "name": "Celta Vigo",
+        "years": "1998–00",
+        "apps": 37,
+        "goals": 0
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2000–03",
+        "apps": 107,
+        "goals": 0
+      },
+      {
+        "name": "Chelsea",
+        "years": "2003–08",
+        "apps": 144,
+        "goals": 0
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "years": "2008–11",
+        "apps": 84,
+        "goals": 1
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "malouda",
+    "display": "Florent Malouda",
+    "match": {
+      "home": "France",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Olympiastadion, Berlin",
+      "date": "9 July 2006",
+      "wikipedia_title": "2006 FIFA World Cup Final"
+    },
+    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
+  },
+  "earworm": {
+    "display": "Pumped Up Kicks — Foster the People",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 15546830
+  },
+  "guess_the_year": {
+    "answer": 2011,
+    "clues": [
+      "An earthquake and tsunami in Japan triggered the Fukushima nuclear disaster",
+      "Osama Bin Laden was shot dead in a compound in Abbottabad, Pakistan",
+      "Amy Winehouse died aged 27",
+      "Uprisings swept through the Arab world, toppling governments that had stood for decades",
+      "Barcelona became European champions for the fourth time in their history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Pablo Escobar was shot dead on a rooftop while trying to escape capture",
+    "location_name": "Los Olivos, Medellín, Colombia",
+    "lat": 6.2518,
+    "lng": -75.5636
+  },
+  "filmography": {
+    "answer": "morgan_freeman",
+    "display": "Morgan Freeman",
+    "films": [
+      "Batman Begins",
+      "Now You See Me",
+      "Million Dollar Baby",
+      "Bruce Almighty",
+      "Se7en",
+      "The Shawshank Redemption"
+    ]
+  }
+}
