@@ -1,93 +1,99 @@
 {
-  "day": 16,
-  "date": "2026-12-11",
+  "day": 17,
+  "date": "2026-12-12",
   "career": {
-    "answer": "makelele",
-    "display": "Claude Makélélé",
-    "wikipedia_title": "Claude Makélélé",
+    "answer": "robinho",
+    "display": "Robinho",
+    "wikipedia_title": "Robinho",
     "clubs": [
       {
-        "name": "Nantes",
-        "years": "1992–97",
-        "apps": 84,
-        "goals": 4
-      },
-      {
-        "name": "Marseille",
-        "years": "1997–98",
-        "apps": 60,
-        "goals": 2
-      },
-      {
-        "name": "Celta Vigo",
-        "years": "1998–00",
-        "apps": 37,
-        "goals": 0
+        "name": "Santos",
+        "years": "2002–05",
+        "apps": 100,
+        "goals": 68
       },
       {
         "name": "Real Madrid",
-        "years": "2000–03",
-        "apps": 107,
-        "goals": 0
+        "years": "2005–08",
+        "apps": 97,
+        "goals": 35
       },
       {
-        "name": "Chelsea",
-        "years": "2003–08",
-        "apps": 144,
-        "goals": 0
+        "name": "Manchester City",
+        "years": "2008–10",
+        "apps": 41,
+        "goals": 14
       },
       {
-        "name": "Paris Saint-Germain",
-        "years": "2008–11",
-        "apps": 84,
-        "goals": 1
+        "name": "AC Milan",
+        "years": "2010–14",
+        "apps": 87,
+        "goals": 25
+      },
+      {
+        "name": "Santos",
+        "years": "2014–15",
+        "apps": 43,
+        "goals": 14
+      },
+      {
+        "name": "Atlético Mineiro",
+        "years": "2015–16",
+        "apps": 30,
+        "goals": 13
+      },
+      {
+        "name": "Sivasspor",
+        "years": "2017–18",
+        "apps": 38,
+        "goals": 13
       }
     ]
   },
   "starting11": {
-    "answer": "malouda",
-    "display": "Florent Malouda",
+    "answer": "renato_sanches",
+    "display": "Renato Sanches",
     "match": {
-      "home": "France",
-      "away": "Italy",
-      "competition": "FIFA World Cup Final",
-      "venue": "Olympiastadion, Berlin",
-      "date": "9 July 2006",
-      "wikipedia_title": "2006 FIFA World Cup Final"
+      "home": "Portugal",
+      "away": "France",
+      "competition": "UEFA European Championship Final",
+      "venue": "Stade de France, Paris",
+      "date": "10 July 2016",
+      "wikipedia_title": "UEFA Euro 2016 Final"
     },
-    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
+    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
   },
   "earworm": {
-    "display": "Pumped Up Kicks — Foster the People",
+    "display": "Sweet Child O' Mine — Guns N' Roses",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 15546830
+    "deezer_id": 518458172
   },
   "guess_the_year": {
-    "answer": 2011,
+    "answer": 2003,
     "clues": [
-      "An earthquake and tsunami in Japan triggered the Fukushima nuclear disaster",
-      "Osama Bin Laden was shot dead in a compound in Abbottabad, Pakistan",
-      "Amy Winehouse died aged 27",
-      "Uprisings swept through the Arab world, toppling governments that had stood for decades",
-      "Barcelona became European champions for the fourth time in their history"
+      "Seven astronauts were killed when Space Shuttle Columbia broke apart during re-entry",
+      "The world's most iconic supersonic passenger jet, Concorde, made its final commercial flight",
+      "A new respiratory illness, SARS, spread from Asia and caused global panic",
+      "Coalition forces invaded Iraq on the basis of weapons of mass destruction",
+      "Roman Abramovich bought Chelsea and changed English football forever"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Pablo Escobar was shot dead on a rooftop while trying to escape capture",
-    "location_name": "Los Olivos, Medellín, Colombia",
-    "lat": 6.2518,
-    "lng": -75.5636
+    "question": "Where the first Olympic Games was held",
+    "location_name": "Ancient Olympia, Elis, Greece",
+    "lat": 37.6388,
+    "lng": 21.63
   },
   "filmography": {
-    "answer": "morgan_freeman",
-    "display": "Morgan Freeman",
+    "answer": "denzel_washington",
+    "display": "Denzel Washington",
     "films": [
-      "Batman Begins",
-      "Now You See Me",
-      "Million Dollar Baby",
-      "Bruce Almighty",
-      "Se7en",
-      "The Shawshank Redemption"
+      "Philadelphia",
+      "American Gangster",
+      "Man on Fire",
+      "Remember the Titans",
+      "Malcolm X",
+      "Training Day"
     ]
   }
 }

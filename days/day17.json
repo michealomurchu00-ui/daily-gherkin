@@ -1,0 +1,99 @@
+{
+  "day": 17,
+  "date": "2026-12-12",
+  "career": {
+    "answer": "robinho",
+    "display": "Robinho",
+    "wikipedia_title": "Robinho",
+    "clubs": [
+      {
+        "name": "Santos",
+        "years": "2002–05",
+        "apps": 100,
+        "goals": 68
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2005–08",
+        "apps": 97,
+        "goals": 35
+      },
+      {
+        "name": "Manchester City",
+        "years": "2008–10",
+        "apps": 41,
+        "goals": 14
+      },
+      {
+        "name": "AC Milan",
+        "years": "2010–14",
+        "apps": 87,
+        "goals": 25
+      },
+      {
+        "name": "Santos",
+        "years": "2014–15",
+        "apps": 43,
+        "goals": 14
+      },
+      {
+        "name": "Atlético Mineiro",
+        "years": "2015–16",
+        "apps": 30,
+        "goals": 13
+      },
+      {
+        "name": "Sivasspor",
+        "years": "2017–18",
+        "apps": 38,
+        "goals": 13
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "renato_sanches",
+    "display": "Renato Sanches",
+    "match": {
+      "home": "Portugal",
+      "away": "France",
+      "competition": "UEFA European Championship Final",
+      "venue": "Stade de France, Paris",
+      "date": "10 July 2016",
+      "wikipedia_title": "UEFA Euro 2016 Final"
+    },
+    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
+  },
+  "earworm": {
+    "display": "Sweet Child O' Mine — Guns N' Roses",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 518458172
+  },
+  "guess_the_year": {
+    "answer": 2003,
+    "clues": [
+      "Seven astronauts were killed when Space Shuttle Columbia broke apart during re-entry",
+      "The world's most iconic supersonic passenger jet, Concorde, made its final commercial flight",
+      "A new respiratory illness, SARS, spread from Asia and caused global panic",
+      "Coalition forces invaded Iraq on the basis of weapons of mass destruction",
+      "Roman Abramovich bought Chelsea and changed English football forever"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the first Olympic Games was held",
+    "location_name": "Ancient Olympia, Elis, Greece",
+    "lat": 37.6388,
+    "lng": 21.63
+  },
+  "filmography": {
+    "answer": "denzel_washington",
+    "display": "Denzel Washington",
+    "films": [
+      "Philadelphia",
+      "American Gangster",
+      "Man on Fire",
+      "Remember the Titans",
+      "Malcolm X",
+      "Training Day"
+    ]
+  }
+}
