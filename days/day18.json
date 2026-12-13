@@ -1,0 +1,87 @@
+{
+  "day": 18,
+  "date": "2026-12-13",
+  "career": {
+    "answer": "shevchenko",
+    "display": "Andriy Shevchenko",
+    "wikipedia_title": "Andriy Shevchenko",
+    "clubs": [
+      {
+        "name": "Dynamo Kyiv",
+        "years": "1994–99",
+        "apps": 176,
+        "goals": 121
+      },
+      {
+        "name": "AC Milan",
+        "years": "1999–06",
+        "apps": 173,
+        "goals": 127
+      },
+      {
+        "name": "Chelsea",
+        "years": "2006–09",
+        "apps": 77,
+        "goals": 9
+      },
+      {
+        "name": "AC Milan",
+        "years": "2008–09",
+        "apps": 56,
+        "goals": 26
+      },
+      {
+        "name": "Dynamo Kyiv",
+        "years": "2009–12",
+        "apps": 55,
+        "goals": 22
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "yaya_toure",
+    "display": "Yaya Touré",
+    "match": {
+      "home": "Barcelona",
+      "away": "Manchester United",
+      "competition": "UEFA Champions League Final",
+      "venue": "Stadio Olimpico, Rome",
+      "date": "27 May 2009",
+      "wikipedia_title": "2009 UEFA Champions League Final"
+    },
+    "lineup_hint": "Barcelona: Valdés; Alves, Piqué, Touré, Abidal; Busquets, Xavi, Iniesta; Messi, Eto'o, Henry"
+  },
+  "earworm": {
+    "display": "Somebody That I Used to Know — Gotye",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 119615552
+  },
+  "guess_the_year": {
+    "answer": 2006,
+    "clues": [
+      "Astronomers voted to strip Pluto of its planetary status after 76 years",
+      "Twitter launched and would reshape how news and politics worked",
+      "Saddam Hussein was executed by hanging, 56 days after sentencing",
+      "The World Cup final ended in one of sport's most infamous moments",
+      "Italy lifted the World Cup despite their captain's act of madness in the final"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
+    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
+    "lat": 40.7115,
+    "lng": -74.0134
+  },
+  "filmography": {
+    "answer": "christian_bale",
+    "display": "Christian Bale",
+    "films": [
+      "Thor: Love and Thunder",
+      "The Big Short",
+      "Ford v Ferrari",
+      "The Fighter",
+      "American Psycho",
+      "The Dark Knight"
+    ]
+  }
+}

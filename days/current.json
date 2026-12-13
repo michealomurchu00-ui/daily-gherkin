@@ -1,99 +1,87 @@
 {
-  "day": 17,
-  "date": "2026-12-12",
+  "day": 18,
+  "date": "2026-12-13",
   "career": {
-    "answer": "robinho",
-    "display": "Robinho",
-    "wikipedia_title": "Robinho",
+    "answer": "shevchenko",
+    "display": "Andriy Shevchenko",
+    "wikipedia_title": "Andriy Shevchenko",
     "clubs": [
       {
-        "name": "Santos",
-        "years": "2002–05",
-        "apps": 100,
-        "goals": 68
-      },
-      {
-        "name": "Real Madrid",
-        "years": "2005–08",
-        "apps": 97,
-        "goals": 35
-      },
-      {
-        "name": "Manchester City",
-        "years": "2008–10",
-        "apps": 41,
-        "goals": 14
+        "name": "Dynamo Kyiv",
+        "years": "1994–99",
+        "apps": 176,
+        "goals": 121
       },
       {
         "name": "AC Milan",
-        "years": "2010–14",
-        "apps": 87,
-        "goals": 25
+        "years": "1999–06",
+        "apps": 173,
+        "goals": 127
       },
       {
-        "name": "Santos",
-        "years": "2014–15",
-        "apps": 43,
-        "goals": 14
+        "name": "Chelsea",
+        "years": "2006–09",
+        "apps": 77,
+        "goals": 9
       },
       {
-        "name": "Atlético Mineiro",
-        "years": "2015–16",
-        "apps": 30,
-        "goals": 13
+        "name": "AC Milan",
+        "years": "2008–09",
+        "apps": 56,
+        "goals": 26
       },
       {
-        "name": "Sivasspor",
-        "years": "2017–18",
-        "apps": 38,
-        "goals": 13
+        "name": "Dynamo Kyiv",
+        "years": "2009–12",
+        "apps": 55,
+        "goals": 22
       }
     ]
   },
   "starting11": {
-    "answer": "renato_sanches",
-    "display": "Renato Sanches",
+    "answer": "yaya_toure",
+    "display": "Yaya Touré",
     "match": {
-      "home": "Portugal",
-      "away": "France",
-      "competition": "UEFA European Championship Final",
-      "venue": "Stade de France, Paris",
-      "date": "10 July 2016",
-      "wikipedia_title": "UEFA Euro 2016 Final"
+      "home": "Barcelona",
+      "away": "Manchester United",
+      "competition": "UEFA Champions League Final",
+      "venue": "Stadio Olimpico, Rome",
+      "date": "27 May 2009",
+      "wikipedia_title": "2009 UEFA Champions League Final"
     },
-    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
+    "lineup_hint": "Barcelona: Valdés; Alves, Piqué, Touré, Abidal; Busquets, Xavi, Iniesta; Messi, Eto'o, Henry"
   },
   "earworm": {
-    "display": "Sweet Child O' Mine — Guns N' Roses",
+    "display": "Somebody That I Used to Know — Gotye",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 518458172
+    "deezer_id": 119615552
   },
   "guess_the_year": {
-    "answer": 2003,
+    "answer": 2006,
     "clues": [
-      "Seven astronauts were killed when Space Shuttle Columbia broke apart during re-entry",
-      "The world's most iconic supersonic passenger jet, Concorde, made its final commercial flight",
-      "A new respiratory illness, SARS, spread from Asia and caused global panic",
-      "Coalition forces invaded Iraq on the basis of weapons of mass destruction",
-      "Roman Abramovich bought Chelsea and changed English football forever"
+      "Astronomers voted to strip Pluto of its planetary status after 76 years",
+      "Twitter launched and would reshape how news and politics worked",
+      "Saddam Hussein was executed by hanging, 56 days after sentencing",
+      "The World Cup final ended in one of sport's most infamous moments",
+      "Italy lifted the World Cup despite their captain's act of madness in the final"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the first Olympic Games was held",
-    "location_name": "Ancient Olympia, Elis, Greece",
-    "lat": 37.6388,
-    "lng": 21.63
+    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
+    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
+    "lat": 40.7115,
+    "lng": -74.0134
   },
   "filmography": {
-    "answer": "denzel_washington",
-    "display": "Denzel Washington",
+    "answer": "christian_bale",
+    "display": "Christian Bale",
     "films": [
-      "Philadelphia",
-      "American Gangster",
-      "Man on Fire",
-      "Remember the Titans",
-      "Malcolm X",
-      "Training Day"
+      "Thor: Love and Thunder",
+      "The Big Short",
+      "Ford v Ferrari",
+      "The Fighter",
+      "American Psycho",
+      "The Dark Knight"
     ]
   }
 }
