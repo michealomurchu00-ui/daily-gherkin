@@ -1,0 +1,99 @@
+{
+  "day": 21,
+  "date": "2026-12-16",
+  "career": {
+    "answer": "vieira",
+    "display": "Patrick Vieira",
+    "wikipedia_title": "Patrick Vieira",
+    "clubs": [
+      {
+        "name": "Cannes",
+        "years": "1993–95",
+        "apps": 10,
+        "goals": 0
+      },
+      {
+        "name": "AC Milan",
+        "years": "1995–96",
+        "apps": 2,
+        "goals": 0
+      },
+      {
+        "name": "Arsenal",
+        "years": "1996–05",
+        "apps": 279,
+        "goals": 33
+      },
+      {
+        "name": "Juventus",
+        "years": "2005–06",
+        "apps": 55,
+        "goals": 4
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2006–10",
+        "apps": 89,
+        "goals": 9
+      },
+      {
+        "name": "Manchester City",
+        "years": "2010–11",
+        "apps": 100,
+        "goals": 5
+      },
+      {
+        "name": "New York Red Bulls",
+        "years": "2010–11",
+        "apps": 100,
+        "goals": 6
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "kuyt",
+    "display": "Dirk Kuyt",
+    "match": {
+      "home": "Spain",
+      "away": "Netherlands",
+      "competition": "FIFA World Cup Final",
+      "venue": "Soccer City, Johannesburg",
+      "date": "11 July 2010",
+      "wikipedia_title": "2010 FIFA World Cup Final"
+    },
+    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
+  },
+  "earworm": {
+    "display": "Bittersweet Symphony — The Verve",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 398570642
+  },
+  "guess_the_year": {
+    "answer": 1998,
+    "clues": [
+      "Two Stanford students filed paperwork for a search engine that would change the internet",
+      "Bill Clinton faced impeachment over a scandal involving an intern",
+      "Titanic swept the Academy Awards",
+      "Apple launched the iMac in a range of candy colours",
+      "The host nation lifted the FIFA World Cup for the first time"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the bullet that started the First World War was fired",
+    "location_name": "Latin Bridge, Sarajevo, Bosnia and Herzegovina",
+    "lat": 43.858,
+    "lng": 18.4322
+  },
+  "filmography": {
+    "answer": "anthony_hopkins",
+    "display": "Anthony Hopkins",
+    "films": [
+      "Thor",
+      "The Mask of Zorro",
+      "Red Dragon",
+      "The Two Popes",
+      "The Father",
+      "The Silence of the Lambs"
+    ]
+  }
+}

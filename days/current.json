@@ -1,105 +1,99 @@
 {
-  "day": 20,
+  "day": 21,
   "date": "2026-12-16",
   "career": {
-    "answer": "villa",
-    "display": "David Villa",
-    "wikipedia_title": "David Villa",
+    "answer": "vieira",
+    "display": "Patrick Vieira",
+    "wikipedia_title": "Patrick Vieira",
     "clubs": [
       {
-        "name": "Sporting Gijón",
-        "years": "2000–03",
-        "apps": 28,
-        "goals": 10
+        "name": "Cannes",
+        "years": "1993–95",
+        "apps": 10,
+        "goals": 0
       },
       {
-        "name": "Real Zaragoza",
-        "years": "2003–05",
-        "apps": 61,
-        "goals": 41
+        "name": "AC Milan",
+        "years": "1995–96",
+        "apps": 2,
+        "goals": 0
       },
       {
-        "name": "Valencia",
-        "years": "2005–10",
-        "apps": 166,
-        "goals": 107
+        "name": "Arsenal",
+        "years": "1996–05",
+        "apps": 279,
+        "goals": 33
       },
       {
-        "name": "Barcelona",
-        "years": "2010–13",
-        "apps": 87,
-        "goals": 48
-      },
-      {
-        "name": "Atlético Madrid",
-        "years": "2013–14",
-        "apps": 60,
-        "goals": 27
-      },
-      {
-        "name": "New York City FC",
-        "years": "2015–18",
-        "apps": 124,
-        "goals": 80
-      },
-      {
-        "name": "Melbourne City",
-        "years": "2019",
-        "apps": 8,
+        "name": "Juventus",
+        "years": "2005–06",
+        "apps": 55,
         "goals": 4
       },
       {
-        "name": "Vissel Kobe",
-        "years": "2019",
-        "apps": 19,
+        "name": "Inter Milan",
+        "years": "2006–10",
+        "apps": 89,
+        "goals": 9
+      },
+      {
+        "name": "Manchester City",
+        "years": "2010–11",
+        "apps": 100,
+        "goals": 5
+      },
+      {
+        "name": "New York Red Bulls",
+        "years": "2010–11",
+        "apps": 100,
         "goals": 6
       }
     ]
   },
   "starting11": {
-    "answer": "fabregas",
-    "display": "Cesc Fàbregas",
+    "answer": "kuyt",
+    "display": "Dirk Kuyt",
     "match": {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "competition": "FA Cup Final",
-      "venue": "Millennium Stadium, Cardiff",
-      "date": "21 May 2005",
-      "wikipedia_title": "2005 FA Cup Final"
+      "home": "Spain",
+      "away": "Netherlands",
+      "competition": "FIFA World Cup Final",
+      "venue": "Soccer City, Johannesburg",
+      "date": "11 July 2010",
+      "wikipedia_title": "2010 FIFA World Cup Final"
     },
-    "lineup_hint": "Arsenal: Lehmann; Lauren, Touré, Senderos, Cole; Ljungberg, Fàbregas, Vieira, Pires; Bergkamp, Reyes"
+    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
   },
   "earworm": {
-    "display": "Take On Me — a-ha",
+    "display": "Bittersweet Symphony — The Verve",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 664107
+    "deezer_id": 398570642
   },
   "guess_the_year": {
-    "answer": 2010,
+    "answer": 1998,
     "clues": [
-      "A devastating earthquake killed over 200,000 people in Haiti",
-      "33 miners were rescued after spending 69 days trapped underground in Chile",
-      "Apple launched the iPad, creating a whole new product category",
-      "An oil rig explosion caused the largest accidental marine oil spill in history",
-      "Spain won their first FIFA World Cup, sealed with the latest goal in final history"
+      "Two Stanford students filed paperwork for a search engine that would change the internet",
+      "Bill Clinton faced impeachment over a scandal involving an intern",
+      "Titanic swept the Academy Awards",
+      "Apple launched the iMac in a range of candy colours",
+      "The host nation lifted the FIFA World Cup for the first time"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Apollo 11 launched on its journey to the moon in 1969",
-    "location_name": "Launch Complex 39A, Kennedy Space Center, Cape Canaveral, Florida, USA",
-    "lat": 28.608,
-    "lng": -80.6042
+    "question": "Where the bullet that started the First World War was fired",
+    "location_name": "Latin Bridge, Sarajevo, Bosnia and Herzegovina",
+    "lat": 43.858,
+    "lng": 18.4322
   },
   "filmography": {
-    "answer": "brad_pitt",
-    "display": "Brad Pitt",
+    "answer": "anthony_hopkins",
+    "display": "Anthony Hopkins",
     "films": [
-      "Babel",
-      "Ocean's Eleven",
-      "Snatch",
-      "Inglourious Basterds",
-      "Moneyball",
-      "Fight Club"
+      "Thor",
+      "The Mask of Zorro",
+      "Red Dragon",
+      "The Two Popes",
+      "The Father",
+      "The Silence of the Lambs"
     ]
   }
 }
