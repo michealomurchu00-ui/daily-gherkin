@@ -1,0 +1,105 @@
+{
+  "day": 20,
+  "date": "2026-12-16",
+  "career": {
+    "answer": "villa",
+    "display": "David Villa",
+    "wikipedia_title": "David Villa",
+    "clubs": [
+      {
+        "name": "Sporting Gijón",
+        "years": "2000–03",
+        "apps": 28,
+        "goals": 10
+      },
+      {
+        "name": "Real Zaragoza",
+        "years": "2003–05",
+        "apps": 61,
+        "goals": 41
+      },
+      {
+        "name": "Valencia",
+        "years": "2005–10",
+        "apps": 166,
+        "goals": 107
+      },
+      {
+        "name": "Barcelona",
+        "years": "2010–13",
+        "apps": 87,
+        "goals": 48
+      },
+      {
+        "name": "Atlético Madrid",
+        "years": "2013–14",
+        "apps": 60,
+        "goals": 27
+      },
+      {
+        "name": "New York City FC",
+        "years": "2015–18",
+        "apps": 124,
+        "goals": 80
+      },
+      {
+        "name": "Melbourne City",
+        "years": "2019",
+        "apps": 8,
+        "goals": 4
+      },
+      {
+        "name": "Vissel Kobe",
+        "years": "2019",
+        "apps": 19,
+        "goals": 6
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "fabregas",
+    "display": "Cesc Fàbregas",
+    "match": {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "competition": "FA Cup Final",
+      "venue": "Millennium Stadium, Cardiff",
+      "date": "21 May 2005",
+      "wikipedia_title": "2005 FA Cup Final"
+    },
+    "lineup_hint": "Arsenal: Lehmann; Lauren, Touré, Senderos, Cole; Ljungberg, Fàbregas, Vieira, Pires; Bergkamp, Reyes"
+  },
+  "earworm": {
+    "display": "Take On Me — a-ha",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 664107
+  },
+  "guess_the_year": {
+    "answer": 2010,
+    "clues": [
+      "A devastating earthquake killed over 200,000 people in Haiti",
+      "33 miners were rescued after spending 69 days trapped underground in Chile",
+      "Apple launched the iPad, creating a whole new product category",
+      "An oil rig explosion caused the largest accidental marine oil spill in history",
+      "Spain won their first FIFA World Cup, sealed with the latest goal in final history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Apollo 11 launched on its journey to the moon in 1969",
+    "location_name": "Launch Complex 39A, Kennedy Space Center, Cape Canaveral, Florida, USA",
+    "lat": 28.608,
+    "lng": -80.6042
+  },
+  "filmography": {
+    "answer": "brad_pitt",
+    "display": "Brad Pitt",
+    "films": [
+      "Babel",
+      "Ocean's Eleven",
+      "Snatch",
+      "Inglourious Basterds",
+      "Moneyball",
+      "Fight Club"
+    ]
+  }
+}
