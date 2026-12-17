@@ -1,99 +1,99 @@
 {
-  "day": 21,
-  "date": "2026-12-16",
+  "day": 22,
+  "date": "2026-12-17",
   "career": {
-    "answer": "vieira",
-    "display": "Patrick Vieira",
-    "wikipedia_title": "Patrick Vieira",
+    "answer": "okocha",
+    "display": "Jay-Jay Okocha",
+    "wikipedia_title": "Austin Okocha",
     "clubs": [
       {
-        "name": "Cannes",
-        "years": "1993–95",
+        "name": "Enugu Rangers",
+        "years": "1990–93",
+        "apps": 38,
+        "goals": 8
+      },
+      {
+        "name": "Borussia Frankfurt",
+        "years": "1993–96",
+        "apps": 68,
+        "goals": 18
+      },
+      {
+        "name": "Fenerbahçe",
+        "years": "1996–98",
+        "apps": 53,
+        "goals": 15
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "years": "1998–02",
+        "apps": 142,
+        "goals": 27
+      },
+      {
+        "name": "Bolton Wanderers",
+        "years": "2002–06",
+        "apps": 99,
+        "goals": 14
+      },
+      {
+        "name": "Hull City",
+        "years": "2006–07",
+        "apps": 12,
+        "goals": 0
+      },
+      {
+        "name": "Al-Ahli Doha",
+        "years": "2007–08",
         "apps": 10,
-        "goals": 0
-      },
-      {
-        "name": "AC Milan",
-        "years": "1995–96",
-        "apps": 2,
-        "goals": 0
-      },
-      {
-        "name": "Arsenal",
-        "years": "1996–05",
-        "apps": 279,
-        "goals": 33
-      },
-      {
-        "name": "Juventus",
-        "years": "2005–06",
-        "apps": 55,
-        "goals": 4
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2006–10",
-        "apps": 89,
-        "goals": 9
-      },
-      {
-        "name": "Manchester City",
-        "years": "2010–11",
-        "apps": 100,
-        "goals": 5
-      },
-      {
-        "name": "New York Red Bulls",
-        "years": "2010–11",
-        "apps": 100,
-        "goals": 6
+        "goals": 2
       }
     ]
   },
   "starting11": {
-    "answer": "kuyt",
-    "display": "Dirk Kuyt",
+    "answer": "juanfran",
+    "display": "Juanfran",
     "match": {
-      "home": "Spain",
-      "away": "Netherlands",
-      "competition": "FIFA World Cup Final",
-      "venue": "Soccer City, Johannesburg",
-      "date": "11 July 2010",
-      "wikipedia_title": "2010 FIFA World Cup Final"
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "competition": "UEFA Champions League Final",
+      "venue": "Estadio da Luz, Lisbon",
+      "date": "24 May 2014",
+      "wikipedia_title": "2014 UEFA Champions League Final"
     },
-    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
+    "lineup_hint": "Atlético: Courtois; Juanfran, Godín, Miranda, Filipe Luís; Tiago, Gabi; Arda Turan, Koke, Raúl García; Diego Costa"
   },
   "earworm": {
-    "display": "Bittersweet Symphony — The Verve",
+    "display": "Under the Bridge — Red Hot Chili Peppers",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 398570642
+    "deezer_id": 785176
   },
   "guess_the_year": {
-    "answer": 1998,
+    "answer": 2012,
     "clues": [
-      "Two Stanford students filed paperwork for a search engine that would change the internet",
-      "Bill Clinton faced impeachment over a scandal involving an intern",
-      "Titanic swept the Academy Awards",
-      "Apple launched the iMac in a range of candy colours",
-      "The host nation lifted the FIFA World Cup for the first time"
+      "Whitney Houston was found dead in a Beverly Hills hotel bathtub",
+      "Felix Baumgartner jumped from the edge of space and broke the sound barrier",
+      "A film franchise ended with its hero battling a masked villain in a sewer",
+      "The world's greatest sporting event came to Great Britain for the first time in 64 years",
+      "A London club became European champions by beating Bayern Munich on penalties"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the bullet that started the First World War was fired",
-    "location_name": "Latin Bridge, Sarajevo, Bosnia and Herzegovina",
-    "lat": 43.858,
-    "lng": 18.4322
+    "question": "Where Charles Darwin observed the wildlife that inspired his theory of evolution",
+    "location_name": "Galápagos Islands, Ecuador",
+    "lat": -0.65,
+    "lng": -90.35
   },
   "filmography": {
-    "answer": "anthony_hopkins",
-    "display": "Anthony Hopkins",
+    "answer": "russell_crowe",
+    "display": "Russell Crowe",
     "films": [
-      "Thor",
-      "The Mask of Zorro",
-      "Red Dragon",
-      "The Two Popes",
-      "The Father",
-      "The Silence of the Lambs"
+      "Thor: Love and Thunder",
+      "Man of Steel",
+      "L.A. Confidential",
+      "Les Misérables",
+      "A Beautiful Mind",
+      "Gladiator"
     ]
   }
 }

@@ -1,0 +1,99 @@
+{
+  "day": 22,
+  "date": "2026-12-17",
+  "career": {
+    "answer": "okocha",
+    "display": "Jay-Jay Okocha",
+    "wikipedia_title": "Austin Okocha",
+    "clubs": [
+      {
+        "name": "Enugu Rangers",
+        "years": "1990–93",
+        "apps": 38,
+        "goals": 8
+      },
+      {
+        "name": "Borussia Frankfurt",
+        "years": "1993–96",
+        "apps": 68,
+        "goals": 18
+      },
+      {
+        "name": "Fenerbahçe",
+        "years": "1996–98",
+        "apps": 53,
+        "goals": 15
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "years": "1998–02",
+        "apps": 142,
+        "goals": 27
+      },
+      {
+        "name": "Bolton Wanderers",
+        "years": "2002–06",
+        "apps": 99,
+        "goals": 14
+      },
+      {
+        "name": "Hull City",
+        "years": "2006–07",
+        "apps": 12,
+        "goals": 0
+      },
+      {
+        "name": "Al-Ahli Doha",
+        "years": "2007–08",
+        "apps": 10,
+        "goals": 2
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "juanfran",
+    "display": "Juanfran",
+    "match": {
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "competition": "UEFA Champions League Final",
+      "venue": "Estadio da Luz, Lisbon",
+      "date": "24 May 2014",
+      "wikipedia_title": "2014 UEFA Champions League Final"
+    },
+    "lineup_hint": "Atlético: Courtois; Juanfran, Godín, Miranda, Filipe Luís; Tiago, Gabi; Arda Turan, Koke, Raúl García; Diego Costa"
+  },
+  "earworm": {
+    "display": "Under the Bridge — Red Hot Chili Peppers",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 785176
+  },
+  "guess_the_year": {
+    "answer": 2012,
+    "clues": [
+      "Whitney Houston was found dead in a Beverly Hills hotel bathtub",
+      "Felix Baumgartner jumped from the edge of space and broke the sound barrier",
+      "A film franchise ended with its hero battling a masked villain in a sewer",
+      "The world's greatest sporting event came to Great Britain for the first time in 64 years",
+      "A London club became European champions by beating Bayern Munich on penalties"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Charles Darwin observed the wildlife that inspired his theory of evolution",
+    "location_name": "Galápagos Islands, Ecuador",
+    "lat": -0.65,
+    "lng": -90.35
+  },
+  "filmography": {
+    "answer": "russell_crowe",
+    "display": "Russell Crowe",
+    "films": [
+      "Thor: Love and Thunder",
+      "Man of Steel",
+      "L.A. Confidential",
+      "Les Misérables",
+      "A Beautiful Mind",
+      "Gladiator"
+    ]
+  }
+}
