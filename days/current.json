@@ -1,111 +1,117 @@
 {
-  "day": 23,
-  "date": "2026-12-18",
+  "day": 24,
+  "date": "2026-12-19",
   "career": {
-    "answer": "veron",
-    "display": "Juan Sebastián Verón",
-    "wikipedia_title": "Juan Sebastián Verón",
+    "answer": "etoo",
+    "display": "Samuel Eto'o",
+    "wikipedia_title": "Samuel Eto'o",
     "clubs": [
       {
-        "name": "Estudiantes",
-        "years": "1992–96",
-        "apps": 41,
-        "goals": 5
+        "name": "Real Madrid",
+        "years": "1997",
+        "apps": 0,
+        "goals": 0
       },
       {
-        "name": "Boca Juniors",
-        "years": "1996–97",
-        "apps": 25,
-        "goals": 5
-      },
-      {
-        "name": "Sampdoria",
+        "name": "Leganés",
         "years": "1997–98",
-        "apps": 36,
-        "goals": 8
+        "apps": 19,
+        "goals": 4
       },
       {
-        "name": "Parma",
-        "years": "1998–99",
-        "apps": 60,
-        "goals": 12
+        "name": "Mallorca",
+        "years": "1999–04",
+        "apps": 103,
+        "goals": 54
       },
       {
-        "name": "Lazio",
-        "years": "1999–01",
-        "apps": 73,
-        "goals": 25
-      },
-      {
-        "name": "Manchester United",
-        "years": "2001–03",
-        "apps": 51,
-        "goals": 11
-      },
-      {
-        "name": "Chelsea",
-        "years": "2003–04",
-        "apps": 14,
-        "goals": 5
+        "name": "Barcelona",
+        "years": "2004–09",
+        "apps": 145,
+        "goals": 108
       },
       {
         "name": "Inter Milan",
-        "years": "2004–06",
-        "apps": 60,
-        "goals": 14
+        "years": "2009–11",
+        "apps": 88,
+        "goals": 53
       },
       {
-        "name": "Estudiantes",
-        "years": "2006–14",
-        "apps": 103,
-        "goals": 16
+        "name": "Anzhi Makhachkala",
+        "years": "2011–13",
+        "apps": 65,
+        "goals": 32
+      },
+      {
+        "name": "Chelsea",
+        "years": "2013–14",
+        "apps": 19,
+        "goals": 9
+      },
+      {
+        "name": "Everton",
+        "years": "2014",
+        "apps": 12,
+        "goals": 2
+      },
+      {
+        "name": "Sampdoria",
+        "years": "2014–15",
+        "apps": 12,
+        "goals": 5
+      },
+      {
+        "name": "Antalyaspor",
+        "years": "2015–17",
+        "apps": 27,
+        "goals": 15
       }
     ]
   },
   "starting11": {
-    "answer": "isco",
-    "display": "Isco",
+    "answer": "mata",
+    "display": "Juan Mata",
     "match": {
-      "home": "Real Madrid",
-      "away": "Liverpool",
+      "home": "Chelsea",
+      "away": "Bayern Munich",
       "competition": "UEFA Champions League Final",
-      "venue": "NSC Olimpiyskiy, Kyiv",
-      "date": "26 May 2018",
-      "wikipedia_title": "2018 UEFA Champions League Final"
+      "venue": "Allianz Arena, Munich",
+      "date": "19 May 2012",
+      "wikipedia_title": "2012 UEFA Champions League Final"
     },
-    "lineup_hint": "Real Madrid: Navas; Carvajal, Varane, Ramos, Marcelo; Casemiro, Kroos, Modric; Isco, Benzema, Asensio"
+    "lineup_hint": "Chelsea: Čech; Bosingwa, Cahill, Terry, Cole; Ramires, Mikel, Lampard, Mata; Torres, Drogba"
   },
   "earworm": {
-    "display": "Crazy — Gnarls Barkley",
+    "display": "Semi-Charmed Life — Third Eye Blind",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 2752209141
+    "deezer_id": 366916761
   },
   "guess_the_year": {
-    "answer": 2014,
+    "answer": 1999,
     "clues": [
-      "Malaysia Airlines flight MH370 disappeared with 239 people on board and was never found",
-      "Robin Williams died by suicide, shocking the world",
-      "Russia seized Crimea, triggering international condemnation",
-      "The Ice Bucket Challenge raised over $115 million for ALS charity",
-      "Germany humiliated the host nation Brazil 7-1 in the World Cup semi-final"
+      "Y2K hysteria gripped the world at its peak",
+      "The Matrix hit cinemas",
+      "Napster launched and shook the music industry",
+      "Stone Cold Steve Austin vs The Rock defined a generation of wrestling",
+      "Manchester United won the treble on the most dramatic night in football history"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Princess Diana died in a car crash in the early hours of 31 August 1997",
-    "location_name": "Pont de l'Alma tunnel, Paris, France",
-    "lat": 48.8637,
-    "lng": 2.3022
+    "question": "Where CSKA Moscow play their home games",
+    "location_name": "VEB Arena, Moscow, Russia",
+    "lat": 55.7158,
+    "lng": 37.7503
   },
   "filmography": {
-    "answer": "orlando_bloom",
-    "display": "Orlando Bloom",
+    "answer": "julia_roberts",
+    "display": "Julia Roberts",
     "films": [
-      "Black Hawk Down",
-      "The Lord of the Rings: The Return of the King",
-      "Troy",
-      "Kingdom of Heaven",
-      "The Hobbit: The Battle of the Five Armies",
-      "Pirates of the Caribbean: The Curse of the Black Pearl"
+      "Mystic Pizza",
+      "Hook",
+      "My Best Friend's Wedding",
+      "Notting Hill",
+      "Erin Brockovich",
+      "Pretty Woman"
     ]
   }
 }
