@@ -1,0 +1,93 @@
+{
+  "day": 26,
+  "date": "2026-12-21",
+  "career": {
+    "answer": "torres",
+    "display": "Fernando Torres",
+    "wikipedia_title": "Fernando Torres",
+    "clubs": [
+      {
+        "name": "Atlético Madrid",
+        "years": "2001–07",
+        "apps": 174,
+        "goals": 75
+      },
+      {
+        "name": "Liverpool",
+        "years": "2007–11",
+        "apps": 102,
+        "goals": 65
+      },
+      {
+        "name": "Chelsea",
+        "years": "2011–15",
+        "apps": 110,
+        "goals": 20
+      },
+      {
+        "name": "AC Milan",
+        "years": "2014–15",
+        "apps": 10,
+        "goals": 1
+      },
+      {
+        "name": "Atlético Madrid",
+        "years": "2015–17",
+        "apps": 43,
+        "goals": 15
+      },
+      {
+        "name": "Sagan Tosu",
+        "years": "2018",
+        "apps": 22,
+        "goals": 5
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "baggio",
+    "display": "Roberto Baggio",
+    "match": {
+      "home": "Brazil",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Rose Bowl, Pasadena",
+      "date": "17 July 1994",
+      "wikipedia_title": "1994 FIFA World Cup Final"
+    },
+    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
+  },
+  "earworm": {
+    "display": "Rolling in the Deep — Adele",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 1174602992
+  },
+  "guess_the_year": {
+    "answer": 2007,
+    "clues": [
+      "Steve Jobs unveiled a device with no physical keyboard that changed how humans communicate",
+      "The Virginia Tech shooting killed 32 students and staff, the deadliest campus shooting in US history",
+      "Harry Potter and the Deathly Hallows sold 11 million copies in its first day",
+      "Barry Bonds broke the all-time Major League Baseball home run record amid controversy",
+      "David Beckham left Real Madrid for the LA Galaxy, shocking the football world"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Cristiano Ronaldo was born",
+    "location_name": "Funchal, Madeira, Portugal",
+    "lat": 32.6669,
+    "lng": -16.9241
+  },
+  "filmography": {
+    "answer": "idris_elba",
+    "display": "Idris Elba",
+    "films": [
+      "The Jungle Book",
+      "Star Trek Beyond",
+      "Fast & Furious Presents: Hobbs & Shaw",
+      "The Suicide Squad",
+      "Prometheus",
+      "Thor"
+    ]
+  }
+}

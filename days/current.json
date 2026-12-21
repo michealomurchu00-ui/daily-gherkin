@@ -1,117 +1,93 @@
 {
-  "day": 25,
-  "date": "2026-12-20",
+  "day": 26,
+  "date": "2026-12-21",
   "career": {
-    "answer": "crespo",
-    "display": "Hernán Crespo",
-    "wikipedia_title": "Hernán Crespo",
+    "answer": "torres",
+    "display": "Fernando Torres",
+    "wikipedia_title": "Fernando Torres",
     "clubs": [
       {
-        "name": "River Plate",
-        "years": "1993–96",
-        "apps": 91,
-        "goals": 55
+        "name": "Atlético Madrid",
+        "years": "2001–07",
+        "apps": 174,
+        "goals": 75
       },
       {
-        "name": "Parma",
-        "years": "1996–00",
-        "apps": 100,
-        "goals": 62
-      },
-      {
-        "name": "Lazio",
-        "years": "2000–02",
-        "apps": 58,
-        "goals": 42
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2002–03",
-        "apps": 40,
-        "goals": 26
+        "name": "Liverpool",
+        "years": "2007–11",
+        "apps": 102,
+        "goals": 65
       },
       {
         "name": "Chelsea",
-        "years": "2003–04",
-        "apps": 19,
-        "goals": 10
+        "years": "2011–15",
+        "apps": 110,
+        "goals": 20
       },
       {
         "name": "AC Milan",
-        "years": "2004–06",
-        "apps": 56,
-        "goals": 39
+        "years": "2014–15",
+        "apps": 10,
+        "goals": 1
       },
       {
-        "name": "Inter Milan",
-        "years": "2006–08",
-        "apps": 78,
-        "goals": 43
+        "name": "Atlético Madrid",
+        "years": "2015–17",
+        "apps": 43,
+        "goals": 15
       },
       {
-        "name": "Chelsea",
-        "years": "2008–09",
-        "apps": 13,
+        "name": "Sagan Tosu",
+        "years": "2018",
+        "apps": 22,
         "goals": 5
-      },
-      {
-        "name": "Genoa",
-        "years": "2009",
-        "apps": 11,
-        "goals": 4
-      },
-      {
-        "name": "Parma",
-        "years": "2009–11",
-        "apps": 14,
-        "goals": 4
       }
     ]
   },
   "starting11": {
-    "answer": "lucas_moura",
-    "display": "Lucas Moura",
+    "answer": "baggio",
+    "display": "Roberto Baggio",
     "match": {
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "competition": "UEFA Champions League Final",
-      "venue": "Wanda Metropolitano, Madrid",
-      "date": "1 June 2019",
-      "wikipedia_title": "2019 UEFA Champions League Final"
+      "home": "Brazil",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Rose Bowl, Pasadena",
+      "date": "17 July 1994",
+      "wikipedia_title": "1994 FIFA World Cup Final"
     },
-    "lineup_hint": "Spurs: Lloris; Trippier, Alderweireld, Vertonghen, Rose; Winks, Sissoko; Lucas Moura, Eriksen, Son; Kane"
+    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
   },
   "earworm": {
-    "display": "Africa — Toto",
+    "display": "Rolling in the Deep — Adele",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 1079668
+    "deezer_id": 1174602992
   },
   "guess_the_year": {
-    "answer": 2004,
+    "answer": 2007,
     "clues": [
-      "A social network launched for Harvard students that changed the world",
-      "Nearly 200 people were killed in coordinated train bombings in Madrid",
-      "A Super Bowl halftime show caused the biggest broadcast controversy in US history",
-      "The highest-grossing film starred a talking donkey and a lovable ogre",
-      "Greece pulled off the biggest upset in European Championship history"
+      "Steve Jobs unveiled a device with no physical keyboard that changed how humans communicate",
+      "The Virginia Tech shooting killed 32 students and staff, the deadliest campus shooting in US history",
+      "Harry Potter and the Deathly Hallows sold 11 million copies in its first day",
+      "Barry Bonds broke the all-time Major League Baseball home run record amid controversy",
+      "David Beckham left Real Madrid for the LA Galaxy, shocking the football world"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the most notorious island prison in American history stood",
-    "location_name": "Alcatraz Island, San Francisco Bay, USA",
-    "lat": 37.8267,
-    "lng": -122.423
+    "question": "Where Cristiano Ronaldo was born",
+    "location_name": "Funchal, Madeira, Portugal",
+    "lat": 32.6669,
+    "lng": -16.9241
   },
   "filmography": {
-    "answer": "joaquin_phoenix",
-    "display": "Joaquin Phoenix",
+    "answer": "idris_elba",
+    "display": "Idris Elba",
     "films": [
-      "To Die For",
-      "Signs",
-      "Her",
-      "Gladiator",
-      "Napoleon",
-      "Joker"
+      "The Jungle Book",
+      "Star Trek Beyond",
+      "Fast & Furious Presents: Hobbs & Shaw",
+      "The Suicide Squad",
+      "Prometheus",
+      "Thor"
     ]
   }
 }
