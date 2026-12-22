@@ -1,93 +1,117 @@
 {
-  "day": 26,
-  "date": "2026-12-21",
+  "day": 27,
+  "date": "2026-12-22",
   "career": {
-    "answer": "torres",
-    "display": "Fernando Torres",
-    "wikipedia_title": "Fernando Torres",
+    "answer": "ibrahimovic",
+    "display": "Zlatan Ibrahimović",
+    "wikipedia_title": "Zlatan Ibrahimović",
     "clubs": [
       {
-        "name": "Atlético Madrid",
-        "years": "2001–07",
-        "apps": 174,
-        "goals": 75
+        "name": "Malmö FF",
+        "years": "1999–01",
+        "apps": 40,
+        "goals": 16
       },
       {
-        "name": "Liverpool",
-        "years": "2007–11",
-        "apps": 102,
-        "goals": 65
+        "name": "Ajax",
+        "years": "2001–04",
+        "apps": 74,
+        "goals": 35
       },
       {
-        "name": "Chelsea",
-        "years": "2011–15",
-        "apps": 110,
-        "goals": 20
+        "name": "Juventus",
+        "years": "2004–06",
+        "apps": 70,
+        "goals": 23
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2006–09",
+        "apps": 88,
+        "goals": 57
+      },
+      {
+        "name": "Barcelona",
+        "years": "2009–10",
+        "apps": 29,
+        "goals": 16
       },
       {
         "name": "AC Milan",
-        "years": "2014–15",
-        "apps": 10,
-        "goals": 1
+        "years": "2010–12",
+        "apps": 61,
+        "goals": 42
       },
       {
-        "name": "Atlético Madrid",
-        "years": "2015–17",
-        "apps": 43,
-        "goals": 15
+        "name": "Paris Saint-Germain",
+        "years": "2012–16",
+        "apps": 122,
+        "goals": 113
       },
       {
-        "name": "Sagan Tosu",
-        "years": "2018",
-        "apps": 22,
-        "goals": 5
+        "name": "Manchester United",
+        "years": "2016–18",
+        "apps": 33,
+        "goals": 17
+      },
+      {
+        "name": "LA Galaxy",
+        "years": "2018–19",
+        "apps": 52,
+        "goals": 52
+      },
+      {
+        "name": "AC Milan",
+        "years": "2020–23",
+        "apps": 53,
+        "goals": 28
       }
     ]
   },
   "starting11": {
-    "answer": "baggio",
-    "display": "Roberto Baggio",
+    "answer": "pjanic",
+    "display": "Miralem Pjanić",
     "match": {
-      "home": "Brazil",
-      "away": "Italy",
-      "competition": "FIFA World Cup Final",
-      "venue": "Rose Bowl, Pasadena",
-      "date": "17 July 1994",
-      "wikipedia_title": "1994 FIFA World Cup Final"
+      "home": "Juventus",
+      "away": "Real Madrid",
+      "competition": "UEFA Champions League Final",
+      "venue": "National Stadium, Cardiff",
+      "date": "3 June 2017",
+      "wikipedia_title": "2017 UEFA Champions League Final"
     },
-    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
+    "lineup_hint": "Juventus: Buffon; Dani Alves, Bonucci, Chiellini, Alex Sandro; Pjanić, Khedira; Cuadrado, Dybala, Mandžukić; Higuaín"
   },
   "earworm": {
-    "display": "Rolling in the Deep — Adele",
-    "preview_url": "days/earworm.mp3",
-    "deezer_id": 1174602992
+    "display": "Take Me to Church — Hozier",
+    "preview_url": null,
+    "deezer_id": null
   },
   "guess_the_year": {
-    "answer": 2007,
+    "answer": 2016,
     "clues": [
-      "Steve Jobs unveiled a device with no physical keyboard that changed how humans communicate",
-      "The Virginia Tech shooting killed 32 students and staff, the deadliest campus shooting in US history",
-      "Harry Potter and the Deathly Hallows sold 11 million copies in its first day",
-      "Barry Bonds broke the all-time Major League Baseball home run record amid controversy",
-      "David Beckham left Real Madrid for the LA Galaxy, shocking the football world"
+      "David Bowie died just two days after releasing his final album",
+      "Voters in the UK chose to leave the EU in a referendum that shocked the world",
+      "Donald Trump won the US presidential election",
+      "Athletes competed in the first South American Olympics",
+      "A 5000-1 outsider won the Premier League"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Cristiano Ronaldo was born",
-    "location_name": "Funchal, Madeira, Portugal",
-    "lat": 32.6669,
-    "lng": -16.9241
+    "question": "Where the world's most famous wildlife presenter was killed by a stingray",
+    "location_name": "Batt Reef, near Port Douglas, Queensland, Australia",
+    "lat": -16.0828,
+    "lng": 145.64
   },
   "filmography": {
-    "answer": "idris_elba",
-    "display": "Idris Elba",
+    "answer": "meryl_streep",
+    "display": "Meryl Streep",
     "films": [
-      "The Jungle Book",
-      "Star Trek Beyond",
-      "Fast & Furious Presents: Hobbs & Shaw",
-      "The Suicide Squad",
-      "Prometheus",
-      "Thor"
+      "Kramer vs. Kramer",
+      "Julie & Julia",
+      "Heartburn",
+      "The Iron Lady",
+      "Sophie's Choice",
+      "The Devil Wears Prada"
     ]
   }
 }
