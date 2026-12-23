@@ -1,0 +1,105 @@
+{
+  "day": 28,
+  "date": "2026-12-23",
+  "career": {
+    "answer": "heskey",
+    "display": "Emile Heskey",
+    "wikipedia_title": "Emile Heskey",
+    "clubs": [
+      {
+        "name": "Leicester City",
+        "years": "1995–00",
+        "apps": 197,
+        "goals": 40
+      },
+      {
+        "name": "Liverpool",
+        "years": "2000–04",
+        "apps": 223,
+        "goals": 39
+      },
+      {
+        "name": "Birmingham City",
+        "years": "2004–06",
+        "apps": 90,
+        "goals": 14
+      },
+      {
+        "name": "Wigan Athletic",
+        "years": "2006–09",
+        "apps": 84,
+        "goals": 22
+      },
+      {
+        "name": "Aston Villa",
+        "years": "2009–12",
+        "apps": 84,
+        "goals": 11
+      },
+      {
+        "name": "Newcastle United",
+        "years": "2012–13",
+        "apps": 11,
+        "goals": 0
+      },
+      {
+        "name": "Bolton Wanderers",
+        "years": "2013–14",
+        "apps": 20,
+        "goals": 3
+      },
+      {
+        "name": "Melbourne City",
+        "years": "2014–15",
+        "apps": 5,
+        "goals": 0
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "sheringham",
+    "display": "Teddy Sheringham",
+    "match": {
+      "home": "Manchester United",
+      "away": "Bayern Munich",
+      "competition": "UEFA Champions League Final",
+      "venue": "Camp Nou, Barcelona",
+      "date": "26 May 1999",
+      "wikipedia_title": "1999 UEFA Champions League Final"
+    },
+    "lineup_hint": "Man Utd: Schmeichel; G. Neville, Johnsen, Stam, Irwin; Beckham, Butt, Blomqvist, Giggs; Cole, Sheringham"
+  },
+  "earworm": {
+    "display": "Superstition — Stevie Wonder",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 596034702
+  },
+  "guess_the_year": {
+    "answer": 2019,
+    "clues": [
+      "Notre Dame Cathedral was devastated by a fire watched live by millions",
+      "Game of Thrones ended to a divisive reaction from fans",
+      "Boeing grounded its 737 Max model after two fatal crashes",
+      "Avengers: Endgame became the highest-grossing superhero film ever made",
+      "Liverpool ended a 14-year wait for a European Cup"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the United States signed its declaration of independence from Britain",
+    "location_name": "Independence Hall, Philadelphia, Pennsylvania, USA",
+    "lat": 39.9489,
+    "lng": -75.15
+  },
+  "filmography": {
+    "answer": "nicole_kidman",
+    "display": "Nicole Kidman",
+    "films": [
+      "Batman Forever",
+      "Aquaman",
+      "Days of Thunder",
+      "The Others",
+      "Eyes Wide Shut",
+      "Moulin Rouge!"
+    ]
+  }
+}
