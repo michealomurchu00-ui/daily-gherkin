@@ -1,105 +1,93 @@
 {
-  "day": 28,
-  "date": "2026-12-23",
+  "day": 29,
+  "date": "2026-12-24",
   "career": {
-    "answer": "heskey",
-    "display": "Emile Heskey",
-    "wikipedia_title": "Emile Heskey",
+    "answer": "wrightphillips",
+    "display": "Shaun Wright-Phillips",
+    "wikipedia_title": "Shaun Wright-Phillips",
     "clubs": [
       {
-        "name": "Leicester City",
-        "years": "1995–00",
-        "apps": 197,
-        "goals": 40
+        "name": "Manchester City",
+        "years": "2000–05",
+        "apps": 93,
+        "goals": 18
       },
       {
-        "name": "Liverpool",
-        "years": "2000–04",
-        "apps": 223,
-        "goals": 39
-      },
-      {
-        "name": "Birmingham City",
-        "years": "2004–06",
-        "apps": 90,
+        "name": "Chelsea",
+        "years": "2005–08",
+        "apps": 83,
         "goals": 14
       },
       {
-        "name": "Wigan Athletic",
-        "years": "2006–09",
-        "apps": 84,
-        "goals": 22
+        "name": "Manchester City",
+        "years": "2008–11",
+        "apps": 91,
+        "goals": 16
       },
       {
-        "name": "Aston Villa",
-        "years": "2009–12",
-        "apps": 84,
-        "goals": 11
+        "name": "Queens Park Rangers",
+        "years": "2011–14",
+        "apps": 68,
+        "goals": 8
       },
       {
-        "name": "Newcastle United",
-        "years": "2012–13",
-        "apps": 11,
+        "name": "Bursaspor",
+        "years": "2014",
+        "apps": 8,
         "goals": 0
       },
       {
-        "name": "Bolton Wanderers",
-        "years": "2013–14",
-        "apps": 20,
-        "goals": 3
-      },
-      {
-        "name": "Melbourne City",
-        "years": "2014–15",
-        "apps": 5,
-        "goals": 0
+        "name": "New York Red Bulls",
+        "years": "2015–16",
+        "apps": 25,
+        "goals": 2
       }
     ]
   },
   "starting11": {
-    "answer": "sheringham",
-    "display": "Teddy Sheringham",
+    "answer": "gotze",
+    "display": "Mario Götze",
     "match": {
-      "home": "Manchester United",
-      "away": "Bayern Munich",
-      "competition": "UEFA Champions League Final",
-      "venue": "Camp Nou, Barcelona",
-      "date": "26 May 1999",
-      "wikipedia_title": "1999 UEFA Champions League Final"
+      "home": "Germany",
+      "away": "Argentina",
+      "competition": "FIFA World Cup Final",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "date": "13 July 2014",
+      "wikipedia_title": "2014 FIFA World Cup Final"
     },
-    "lineup_hint": "Man Utd: Schmeichel; G. Neville, Johnsen, Stam, Irwin; Beckham, Butt, Blomqvist, Giggs; Cole, Sheringham"
+    "lineup_hint": "Germany: Neuer; Lahm, Boateng, Hummels, Höwedes; Schweinsteiger, Khedira; Müller, Kroos, Özil; Klose"
   },
   "earworm": {
-    "display": "Superstition — Stevie Wonder",
+    "display": "Get Lucky — Daft Punk",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 596034702
+    "deezer_id": 67238735
   },
   "guess_the_year": {
-    "answer": 2019,
+    "answer": 2002,
     "clues": [
-      "Notre Dame Cathedral was devastated by a fire watched live by millions",
-      "Game of Thrones ended to a divisive reaction from fans",
-      "Boeing grounded its 737 Max model after two fatal crashes",
-      "Avengers: Endgame became the highest-grossing superhero film ever made",
-      "Liverpool ended a 14-year wait for a European Cup"
+      "European countries began using the Euro as physical coins and notes for the first time",
+      "A coordinated bombing at a Bali tourist resort killed 202 people, mostly young backpackers",
+      "Queen Elizabeth The Queen Mother died aged 101",
+      "Eminem made his Hollywood debut in the semi-autobiographical film 8 Mile",
+      "Brazil won their fifth FIFA World Cup in Japan and South Korea"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the United States signed its declaration of independence from Britain",
-    "location_name": "Independence Hall, Philadelphia, Pennsylvania, USA",
-    "lat": 39.9489,
-    "lng": -75.15
+    "question": "Where the first iPhone was unveiled to the world by Steve Jobs",
+    "location_name": "Moscone Center, San Francisco, California, USA",
+    "lat": 37.7836,
+    "lng": -122.4005
   },
   "filmography": {
-    "answer": "nicole_kidman",
-    "display": "Nicole Kidman",
+    "answer": "emily_blunt",
+    "display": "Emily Blunt",
     "films": [
-      "Batman Forever",
-      "Aquaman",
-      "Days of Thunder",
-      "The Others",
-      "Eyes Wide Shut",
-      "Moulin Rouge!"
+      "Mary Poppins Returns",
+      "Oppenheimer",
+      "Sicario",
+      "Edge of Tomorrow",
+      "The Devil Wears Prada",
+      "A Quiet Place"
     ]
   }
 }

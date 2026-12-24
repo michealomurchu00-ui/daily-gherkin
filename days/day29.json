@@ -1,0 +1,93 @@
+{
+  "day": 29,
+  "date": "2026-12-24",
+  "career": {
+    "answer": "wrightphillips",
+    "display": "Shaun Wright-Phillips",
+    "wikipedia_title": "Shaun Wright-Phillips",
+    "clubs": [
+      {
+        "name": "Manchester City",
+        "years": "2000–05",
+        "apps": 93,
+        "goals": 18
+      },
+      {
+        "name": "Chelsea",
+        "years": "2005–08",
+        "apps": 83,
+        "goals": 14
+      },
+      {
+        "name": "Manchester City",
+        "years": "2008–11",
+        "apps": 91,
+        "goals": 16
+      },
+      {
+        "name": "Queens Park Rangers",
+        "years": "2011–14",
+        "apps": 68,
+        "goals": 8
+      },
+      {
+        "name": "Bursaspor",
+        "years": "2014",
+        "apps": 8,
+        "goals": 0
+      },
+      {
+        "name": "New York Red Bulls",
+        "years": "2015–16",
+        "apps": 25,
+        "goals": 2
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "gotze",
+    "display": "Mario Götze",
+    "match": {
+      "home": "Germany",
+      "away": "Argentina",
+      "competition": "FIFA World Cup Final",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "date": "13 July 2014",
+      "wikipedia_title": "2014 FIFA World Cup Final"
+    },
+    "lineup_hint": "Germany: Neuer; Lahm, Boateng, Hummels, Höwedes; Schweinsteiger, Khedira; Müller, Kroos, Özil; Klose"
+  },
+  "earworm": {
+    "display": "Get Lucky — Daft Punk",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 67238735
+  },
+  "guess_the_year": {
+    "answer": 2002,
+    "clues": [
+      "European countries began using the Euro as physical coins and notes for the first time",
+      "A coordinated bombing at a Bali tourist resort killed 202 people, mostly young backpackers",
+      "Queen Elizabeth The Queen Mother died aged 101",
+      "Eminem made his Hollywood debut in the semi-autobiographical film 8 Mile",
+      "Brazil won their fifth FIFA World Cup in Japan and South Korea"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the first iPhone was unveiled to the world by Steve Jobs",
+    "location_name": "Moscone Center, San Francisco, California, USA",
+    "lat": 37.7836,
+    "lng": -122.4005
+  },
+  "filmography": {
+    "answer": "emily_blunt",
+    "display": "Emily Blunt",
+    "films": [
+      "Mary Poppins Returns",
+      "Oppenheimer",
+      "Sicario",
+      "Edge of Tomorrow",
+      "The Devil Wears Prada",
+      "A Quiet Place"
+    ]
+  }
+}
