@@ -1,93 +1,87 @@
 {
-  "day": 29,
-  "date": "2026-12-24",
+  "day": 30,
+  "date": "2026-12-25",
   "career": {
-    "answer": "wrightphillips",
-    "display": "Shaun Wright-Phillips",
-    "wikipedia_title": "Shaun Wright-Phillips",
+    "answer": "owen",
+    "display": "Michael Owen",
+    "wikipedia_title": "Michael Owen",
     "clubs": [
       {
-        "name": "Manchester City",
-        "years": "2000–05",
-        "apps": 93,
-        "goals": 18
+        "name": "Liverpool",
+        "years": "1996–04",
+        "apps": 297,
+        "goals": 158
       },
       {
-        "name": "Chelsea",
-        "years": "2005–08",
-        "apps": 83,
-        "goals": 14
+        "name": "Real Madrid",
+        "years": "2004–05",
+        "apps": 36,
+        "goals": 13
       },
       {
-        "name": "Manchester City",
-        "years": "2008–11",
-        "apps": 91,
-        "goals": 16
+        "name": "Newcastle United",
+        "years": "2005–09",
+        "apps": 71,
+        "goals": 26
       },
       {
-        "name": "Queens Park Rangers",
-        "years": "2011–14",
-        "apps": 68,
-        "goals": 8
+        "name": "Manchester United",
+        "years": "2009–12",
+        "apps": 52,
+        "goals": 17
       },
       {
-        "name": "Bursaspor",
-        "years": "2014",
-        "apps": 8,
-        "goals": 0
-      },
-      {
-        "name": "New York Red Bulls",
-        "years": "2015–16",
-        "apps": 25,
-        "goals": 2
+        "name": "Stoke City",
+        "years": "2012–13",
+        "apps": 31,
+        "goals": 4
       }
     ]
   },
   "starting11": {
-    "answer": "gotze",
-    "display": "Mario Götze",
+    "answer": "xabi_alonso",
+    "display": "Xabi Alonso",
     "match": {
-      "home": "Germany",
-      "away": "Argentina",
-      "competition": "FIFA World Cup Final",
-      "venue": "Estádio do Maracanã, Rio de Janeiro",
-      "date": "13 July 2014",
-      "wikipedia_title": "2014 FIFA World Cup Final"
+      "home": "Liverpool",
+      "away": "AC Milan",
+      "competition": "UEFA Champions League Final",
+      "venue": "Atatürk Olympic Stadium, Istanbul",
+      "date": "25 May 2005",
+      "wikipedia_title": "2005 UEFA Champions League Final"
     },
-    "lineup_hint": "Germany: Neuer; Lahm, Boateng, Hummels, Höwedes; Schweinsteiger, Khedira; Müller, Kroos, Özil; Klose"
+    "lineup_hint": "Liverpool: Dudek; Finnan, Carragher, Hyypiä, Traore; Gerrard, Alonso, Hamann; Kewell, Baros, Riise"
   },
   "earworm": {
-    "display": "Get Lucky — Daft Punk",
+    "display": "Dog Days Are Over — Florence + The Machine",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 67238735
+    "deezer_id": 1000978082
   },
   "guess_the_year": {
-    "answer": 2002,
+    "answer": 2008,
     "clues": [
-      "European countries began using the Euro as physical coins and notes for the first time",
-      "A coordinated bombing at a Bali tourist resort killed 202 people, mostly young backpackers",
-      "Queen Elizabeth The Queen Mother died aged 101",
-      "Eminem made his Hollywood debut in the semi-autobiographical film 8 Mile",
-      "Brazil won their fifth FIFA World Cup in Japan and South Korea"
+      "The collapse of Lehman Brothers triggered the worst global financial crisis since the 1930s",
+      "Heath Ledger died before audiences even saw his most iconic performance",
+      "Barack Obama became the first Black president of the United States",
+      "The world's most watched sporting event was held in a stadium nicknamed The Bird's Nest",
+      "Spain won their first major tournament in 44 years"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the first iPhone was unveiled to the world by Steve Jobs",
-    "location_name": "Moscone Center, San Francisco, California, USA",
-    "lat": 37.7836,
-    "lng": -122.4005
+    "question": "Where a Roman city was buried under volcanic ash and preserved for 2,000 years",
+    "location_name": "Pompeii, Campania, Italy",
+    "lat": 40.7462,
+    "lng": 14.4989
   },
   "filmography": {
-    "answer": "emily_blunt",
-    "display": "Emily Blunt",
+    "answer": "jamie_foxx",
+    "display": "Jamie Foxx",
     "films": [
-      "Mary Poppins Returns",
-      "Oppenheimer",
-      "Sicario",
-      "Edge of Tomorrow",
-      "The Devil Wears Prada",
-      "A Quiet Place"
+      "Horrible Bosses",
+      "The Amazing Spider-Man 2",
+      "Baby Driver",
+      "Miami Vice",
+      "Collateral",
+      "Django Unchained"
     ]
   }
 }

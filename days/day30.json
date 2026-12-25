@@ -1,0 +1,87 @@
+{
+  "day": 30,
+  "date": "2026-12-25",
+  "career": {
+    "answer": "owen",
+    "display": "Michael Owen",
+    "wikipedia_title": "Michael Owen",
+    "clubs": [
+      {
+        "name": "Liverpool",
+        "years": "1996–04",
+        "apps": 297,
+        "goals": 158
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2004–05",
+        "apps": 36,
+        "goals": 13
+      },
+      {
+        "name": "Newcastle United",
+        "years": "2005–09",
+        "apps": 71,
+        "goals": 26
+      },
+      {
+        "name": "Manchester United",
+        "years": "2009–12",
+        "apps": 52,
+        "goals": 17
+      },
+      {
+        "name": "Stoke City",
+        "years": "2012–13",
+        "apps": 31,
+        "goals": 4
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "xabi_alonso",
+    "display": "Xabi Alonso",
+    "match": {
+      "home": "Liverpool",
+      "away": "AC Milan",
+      "competition": "UEFA Champions League Final",
+      "venue": "Atatürk Olympic Stadium, Istanbul",
+      "date": "25 May 2005",
+      "wikipedia_title": "2005 UEFA Champions League Final"
+    },
+    "lineup_hint": "Liverpool: Dudek; Finnan, Carragher, Hyypiä, Traore; Gerrard, Alonso, Hamann; Kewell, Baros, Riise"
+  },
+  "earworm": {
+    "display": "Dog Days Are Over — Florence + The Machine",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 1000978082
+  },
+  "guess_the_year": {
+    "answer": 2008,
+    "clues": [
+      "The collapse of Lehman Brothers triggered the worst global financial crisis since the 1930s",
+      "Heath Ledger died before audiences even saw his most iconic performance",
+      "Barack Obama became the first Black president of the United States",
+      "The world's most watched sporting event was held in a stadium nicknamed The Bird's Nest",
+      "Spain won their first major tournament in 44 years"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where a Roman city was buried under volcanic ash and preserved for 2,000 years",
+    "location_name": "Pompeii, Campania, Italy",
+    "lat": 40.7462,
+    "lng": 14.4989
+  },
+  "filmography": {
+    "answer": "jamie_foxx",
+    "display": "Jamie Foxx",
+    "films": [
+      "Horrible Bosses",
+      "The Amazing Spider-Man 2",
+      "Baby Driver",
+      "Miami Vice",
+      "Collateral",
+      "Django Unchained"
+    ]
+  }
+}
