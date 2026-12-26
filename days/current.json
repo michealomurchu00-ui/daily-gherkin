@@ -1,87 +1,117 @@
 {
-  "day": 30,
-  "date": "2026-12-25",
+  "day": 31,
+  "date": "2026-12-26",
   "career": {
-    "answer": "owen",
-    "display": "Michael Owen",
-    "wikipedia_title": "Michael Owen",
+    "answer": "etoo",
+    "display": "Samuel Eto'o",
+    "wikipedia_title": "Samuel Eto'o",
     "clubs": [
       {
-        "name": "Liverpool",
-        "years": "1996–04",
-        "apps": 297,
-        "goals": 158
-      },
-      {
         "name": "Real Madrid",
-        "years": "2004–05",
-        "apps": 36,
-        "goals": 13
+        "years": "1997",
+        "apps": 0,
+        "goals": 0
       },
       {
-        "name": "Newcastle United",
-        "years": "2005–09",
-        "apps": 71,
-        "goals": 26
-      },
-      {
-        "name": "Manchester United",
-        "years": "2009–12",
-        "apps": 52,
-        "goals": 17
-      },
-      {
-        "name": "Stoke City",
-        "years": "2012–13",
-        "apps": 31,
+        "name": "Leganés",
+        "years": "1997–98",
+        "apps": 19,
         "goals": 4
+      },
+      {
+        "name": "Mallorca",
+        "years": "1999–04",
+        "apps": 103,
+        "goals": 54
+      },
+      {
+        "name": "Barcelona",
+        "years": "2004–09",
+        "apps": 145,
+        "goals": 108
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2009–11",
+        "apps": 88,
+        "goals": 53
+      },
+      {
+        "name": "Anzhi Makhachkala",
+        "years": "2011–13",
+        "apps": 65,
+        "goals": 32
+      },
+      {
+        "name": "Chelsea",
+        "years": "2013–14",
+        "apps": 19,
+        "goals": 9
+      },
+      {
+        "name": "Everton",
+        "years": "2014",
+        "apps": 12,
+        "goals": 2
+      },
+      {
+        "name": "Sampdoria",
+        "years": "2014–15",
+        "apps": 12,
+        "goals": 5
+      },
+      {
+        "name": "Antalyaspor",
+        "years": "2015–17",
+        "apps": 27,
+        "goals": 15
       }
     ]
   },
   "starting11": {
-    "answer": "xabi_alonso",
-    "display": "Xabi Alonso",
+    "answer": "baggio",
+    "display": "Roberto Baggio",
     "match": {
-      "home": "Liverpool",
-      "away": "AC Milan",
-      "competition": "UEFA Champions League Final",
-      "venue": "Atatürk Olympic Stadium, Istanbul",
-      "date": "25 May 2005",
-      "wikipedia_title": "2005 UEFA Champions League Final"
+      "home": "Brazil",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Rose Bowl, Pasadena",
+      "date": "17 July 1994",
+      "wikipedia_title": "1994 FIFA World Cup Final"
     },
-    "lineup_hint": "Liverpool: Dudek; Finnan, Carragher, Hyypiä, Traore; Gerrard, Alonso, Hamann; Kewell, Baros, Riise"
+    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
   },
   "earworm": {
-    "display": "Dog Days Are Over — Florence + The Machine",
+    "display": "Superstition — Stevie Wonder",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 1000978082
+    "deezer_id": 596034702
   },
   "guess_the_year": {
-    "answer": 2008,
+    "answer": 2011,
     "clues": [
-      "The collapse of Lehman Brothers triggered the worst global financial crisis since the 1930s",
-      "Heath Ledger died before audiences even saw his most iconic performance",
-      "Barack Obama became the first Black president of the United States",
-      "The world's most watched sporting event was held in a stadium nicknamed The Bird's Nest",
-      "Spain won their first major tournament in 44 years"
+      "An earthquake and tsunami in Japan triggered the Fukushima nuclear disaster",
+      "Osama Bin Laden was shot dead in a compound in Abbottabad, Pakistan",
+      "Amy Winehouse died aged 27",
+      "Uprisings swept through the Arab world, toppling governments that had stood for decades",
+      "Barcelona became European champions for the fourth time in their history"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where a Roman city was buried under volcanic ash and preserved for 2,000 years",
-    "location_name": "Pompeii, Campania, Italy",
-    "lat": 40.7462,
-    "lng": 14.4989
+    "question": "Where Bob Marley was born in a tiny village in the hills",
+    "location_name": "Nine Mile, Saint Ann Parish, Jamaica",
+    "lat": 18.3384,
+    "lng": -77.1657
   },
   "filmography": {
-    "answer": "jamie_foxx",
-    "display": "Jamie Foxx",
+    "answer": "morgan_freeman",
+    "display": "Morgan Freeman",
     "films": [
-      "Horrible Bosses",
-      "The Amazing Spider-Man 2",
-      "Baby Driver",
-      "Miami Vice",
-      "Collateral",
-      "Django Unchained"
+      "Batman Begins",
+      "Now You See Me",
+      "Million Dollar Baby",
+      "Bruce Almighty",
+      "Se7en",
+      "The Shawshank Redemption"
     ]
   }
 }

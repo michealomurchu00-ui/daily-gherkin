@@ -1,0 +1,117 @@
+{
+  "day": 31,
+  "date": "2026-12-26",
+  "career": {
+    "answer": "etoo",
+    "display": "Samuel Eto'o",
+    "wikipedia_title": "Samuel Eto'o",
+    "clubs": [
+      {
+        "name": "Real Madrid",
+        "years": "1997",
+        "apps": 0,
+        "goals": 0
+      },
+      {
+        "name": "Leganés",
+        "years": "1997–98",
+        "apps": 19,
+        "goals": 4
+      },
+      {
+        "name": "Mallorca",
+        "years": "1999–04",
+        "apps": 103,
+        "goals": 54
+      },
+      {
+        "name": "Barcelona",
+        "years": "2004–09",
+        "apps": 145,
+        "goals": 108
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2009–11",
+        "apps": 88,
+        "goals": 53
+      },
+      {
+        "name": "Anzhi Makhachkala",
+        "years": "2011–13",
+        "apps": 65,
+        "goals": 32
+      },
+      {
+        "name": "Chelsea",
+        "years": "2013–14",
+        "apps": 19,
+        "goals": 9
+      },
+      {
+        "name": "Everton",
+        "years": "2014",
+        "apps": 12,
+        "goals": 2
+      },
+      {
+        "name": "Sampdoria",
+        "years": "2014–15",
+        "apps": 12,
+        "goals": 5
+      },
+      {
+        "name": "Antalyaspor",
+        "years": "2015–17",
+        "apps": 27,
+        "goals": 15
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "baggio",
+    "display": "Roberto Baggio",
+    "match": {
+      "home": "Brazil",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Rose Bowl, Pasadena",
+      "date": "17 July 1994",
+      "wikipedia_title": "1994 FIFA World Cup Final"
+    },
+    "lineup_hint": "Italy: Pagliuca; Mussi, Baresi, Maldini, Benarrivo; Berti, Albertini, Evani; Donadoni; R. Baggio, Massaro"
+  },
+  "earworm": {
+    "display": "Superstition — Stevie Wonder",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 596034702
+  },
+  "guess_the_year": {
+    "answer": 2011,
+    "clues": [
+      "An earthquake and tsunami in Japan triggered the Fukushima nuclear disaster",
+      "Osama Bin Laden was shot dead in a compound in Abbottabad, Pakistan",
+      "Amy Winehouse died aged 27",
+      "Uprisings swept through the Arab world, toppling governments that had stood for decades",
+      "Barcelona became European champions for the fourth time in their history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Bob Marley was born in a tiny village in the hills",
+    "location_name": "Nine Mile, Saint Ann Parish, Jamaica",
+    "lat": 18.3384,
+    "lng": -77.1657
+  },
+  "filmography": {
+    "answer": "morgan_freeman",
+    "display": "Morgan Freeman",
+    "films": [
+      "Batman Begins",
+      "Now You See Me",
+      "Million Dollar Baby",
+      "Bruce Almighty",
+      "Se7en",
+      "The Shawshank Redemption"
+    ]
+  }
+}
