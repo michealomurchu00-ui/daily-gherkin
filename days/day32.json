@@ -1,0 +1,99 @@
+{
+  "day": 32,
+  "date": "2026-12-27",
+  "career": {
+    "answer": "robinho",
+    "display": "Robinho",
+    "wikipedia_title": "Robinho",
+    "clubs": [
+      {
+        "name": "Santos",
+        "years": "2002–05",
+        "apps": 100,
+        "goals": 68
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2005–08",
+        "apps": 97,
+        "goals": 35
+      },
+      {
+        "name": "Manchester City",
+        "years": "2008–10",
+        "apps": 41,
+        "goals": 14
+      },
+      {
+        "name": "AC Milan",
+        "years": "2010–14",
+        "apps": 87,
+        "goals": 25
+      },
+      {
+        "name": "Santos",
+        "years": "2014–15",
+        "apps": 43,
+        "goals": 14
+      },
+      {
+        "name": "Atlético Mineiro",
+        "years": "2015–16",
+        "apps": 30,
+        "goals": 13
+      },
+      {
+        "name": "Sivasspor",
+        "years": "2017–18",
+        "apps": 38,
+        "goals": 13
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "pjanic",
+    "display": "Miralem Pjanić",
+    "match": {
+      "home": "Juventus",
+      "away": "Real Madrid",
+      "competition": "UEFA Champions League Final",
+      "venue": "National Stadium, Cardiff",
+      "date": "3 June 2017",
+      "wikipedia_title": "2017 UEFA Champions League Final"
+    },
+    "lineup_hint": "Juventus: Buffon; Dani Alves, Bonucci, Chiellini, Alex Sandro; Pjanić, Khedira; Cuadrado, Dybala, Mandžukić; Higuaín"
+  },
+  "earworm": {
+    "display": "Under the Bridge — Red Hot Chili Peppers",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 785176
+  },
+  "guess_the_year": {
+    "answer": 1998,
+    "clues": [
+      "Two Stanford students filed paperwork for a search engine that would change the internet",
+      "Bill Clinton faced impeachment over a scandal involving an intern",
+      "Titanic swept the Academy Awards",
+      "Apple launched the iMac in a range of candy colours",
+      "The host nation lifted the FIFA World Cup for the first time"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where a Roman city was buried under volcanic ash and preserved for 2,000 years",
+    "location_name": "Pompeii, Campania, Italy",
+    "lat": 40.7462,
+    "lng": 14.4989
+  },
+  "filmography": {
+    "answer": "orlando_bloom",
+    "display": "Orlando Bloom",
+    "films": [
+      "Black Hawk Down",
+      "The Lord of the Rings: The Return of the King",
+      "Troy",
+      "Kingdom of Heaven",
+      "The Hobbit: The Battle of the Five Armies",
+      "Pirates of the Caribbean: The Curse of the Black Pearl"
+    ]
+  }
+}
