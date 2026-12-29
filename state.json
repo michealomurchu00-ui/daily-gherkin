@@ -1,36 +1,42 @@
 {
-  "day": 33,
+  "day": 34,
   "used": {
     "career_path": [
       3,
       9,
-      2
+      2,
+      6
     ],
     "starting11": [
       14,
       8,
-      1
+      1,
+      12
     ],
     "earworm": [
       3,
       8,
-      1
+      1,
+      4
     ],
     "guess_the_year": [
       14,
       6,
-      7
+      7,
+      2
     ],
     "pin_the_pickle": [
       10,
       7,
-      3
+      3,
+      6
     ],
     "filmography": [
       1,
       14,
-      13
+      13,
+      10
     ],
-    "filmography_last_id": 13
+    "filmography_last_id": 10
   }
 }

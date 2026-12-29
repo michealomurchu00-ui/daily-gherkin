@@ -1,0 +1,87 @@
+{
+  "day": 34,
+  "date": "2026-12-29",
+  "career": {
+    "answer": "shevchenko",
+    "display": "Andriy Shevchenko",
+    "wikipedia_title": "Andriy Shevchenko",
+    "clubs": [
+      {
+        "name": "Dynamo Kyiv",
+        "years": "1994–99",
+        "apps": 176,
+        "goals": 121
+      },
+      {
+        "name": "AC Milan",
+        "years": "1999–06",
+        "apps": 173,
+        "goals": 127
+      },
+      {
+        "name": "Chelsea",
+        "years": "2006–09",
+        "apps": 77,
+        "goals": 9
+      },
+      {
+        "name": "AC Milan",
+        "years": "2008–09",
+        "apps": 56,
+        "goals": 26
+      },
+      {
+        "name": "Dynamo Kyiv",
+        "years": "2009–12",
+        "apps": 55,
+        "goals": 22
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "lucas_moura",
+    "display": "Lucas Moura",
+    "match": {
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "competition": "UEFA Champions League Final",
+      "venue": "Wanda Metropolitano, Madrid",
+      "date": "1 June 2019",
+      "wikipedia_title": "2019 UEFA Champions League Final"
+    },
+    "lineup_hint": "Spurs: Lloris; Trippier, Alderweireld, Vertonghen, Rose; Winks, Sissoko; Lucas Moura, Eriksen, Son; Kane"
+  },
+  "earworm": {
+    "display": "Somebody That I Used to Know — Gotye",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 119615552
+  },
+  "guess_the_year": {
+    "answer": 2004,
+    "clues": [
+      "A social network launched for Harvard students that changed the world",
+      "Nearly 200 people were killed in coordinated train bombings in Madrid",
+      "A Super Bowl halftime show caused the biggest broadcast controversy in US history",
+      "The highest-grossing film starred a talking donkey and a lovable ogre",
+      "Greece pulled off the biggest upset in European Championship history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
+    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
+    "lat": 40.7115,
+    "lng": -74.0134
+  },
+  "filmography": {
+    "answer": "russell_crowe",
+    "display": "Russell Crowe",
+    "films": [
+      "Thor: Love and Thunder",
+      "Man of Steel",
+      "L.A. Confidential",
+      "Les Misérables",
+      "A Beautiful Mind",
+      "Gladiator"
+    ]
+  }
+}
