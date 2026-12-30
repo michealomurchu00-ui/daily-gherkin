@@ -1,87 +1,117 @@
 {
-  "day": 34,
-  "date": "2026-12-29",
+  "day": 35,
+  "date": "2026-12-30",
   "career": {
-    "answer": "shevchenko",
-    "display": "Andriy Shevchenko",
-    "wikipedia_title": "Andriy Shevchenko",
+    "answer": "ibrahimovic",
+    "display": "Zlatan Ibrahimović",
+    "wikipedia_title": "Zlatan Ibrahimović",
     "clubs": [
       {
-        "name": "Dynamo Kyiv",
-        "years": "1994–99",
-        "apps": 176,
-        "goals": 121
+        "name": "Malmö FF",
+        "years": "1999–01",
+        "apps": 40,
+        "goals": 16
       },
       {
-        "name": "AC Milan",
-        "years": "1999–06",
-        "apps": 173,
-        "goals": 127
+        "name": "Ajax",
+        "years": "2001–04",
+        "apps": 74,
+        "goals": 35
       },
       {
-        "name": "Chelsea",
+        "name": "Juventus",
+        "years": "2004–06",
+        "apps": 70,
+        "goals": 23
+      },
+      {
+        "name": "Inter Milan",
         "years": "2006–09",
-        "apps": 77,
-        "goals": 9
+        "apps": 88,
+        "goals": 57
+      },
+      {
+        "name": "Barcelona",
+        "years": "2009–10",
+        "apps": 29,
+        "goals": 16
       },
       {
         "name": "AC Milan",
-        "years": "2008–09",
-        "apps": 56,
-        "goals": 26
+        "years": "2010–12",
+        "apps": 61,
+        "goals": 42
       },
       {
-        "name": "Dynamo Kyiv",
-        "years": "2009–12",
-        "apps": 55,
-        "goals": 22
+        "name": "Paris Saint-Germain",
+        "years": "2012–16",
+        "apps": 122,
+        "goals": 113
+      },
+      {
+        "name": "Manchester United",
+        "years": "2016–18",
+        "apps": 33,
+        "goals": 17
+      },
+      {
+        "name": "LA Galaxy",
+        "years": "2018–19",
+        "apps": 52,
+        "goals": 52
+      },
+      {
+        "name": "AC Milan",
+        "years": "2020–23",
+        "apps": 53,
+        "goals": 28
       }
     ]
   },
   "starting11": {
-    "answer": "lucas_moura",
-    "display": "Lucas Moura",
+    "answer": "renato_sanches",
+    "display": "Renato Sanches",
     "match": {
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "competition": "UEFA Champions League Final",
-      "venue": "Wanda Metropolitano, Madrid",
-      "date": "1 June 2019",
-      "wikipedia_title": "2019 UEFA Champions League Final"
+      "home": "Portugal",
+      "away": "France",
+      "competition": "UEFA European Championship Final",
+      "venue": "Stade de France, Paris",
+      "date": "10 July 2016",
+      "wikipedia_title": "UEFA Euro 2016 Final"
     },
-    "lineup_hint": "Spurs: Lloris; Trippier, Alderweireld, Vertonghen, Rose; Winks, Sissoko; Lucas Moura, Eriksen, Son; Kane"
+    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
   },
   "earworm": {
-    "display": "Somebody That I Used to Know — Gotye",
+    "display": "Bittersweet Symphony — The Verve",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 119615552
+    "deezer_id": 398570642
   },
   "guess_the_year": {
-    "answer": 2004,
+    "answer": 2014,
     "clues": [
-      "A social network launched for Harvard students that changed the world",
-      "Nearly 200 people were killed in coordinated train bombings in Madrid",
-      "A Super Bowl halftime show caused the biggest broadcast controversy in US history",
-      "The highest-grossing film starred a talking donkey and a lovable ogre",
-      "Greece pulled off the biggest upset in European Championship history"
+      "Malaysia Airlines flight MH370 disappeared with 239 people on board and was never found",
+      "Robin Williams died by suicide, shocking the world",
+      "Russia seized Crimea, triggering international condemnation",
+      "The Ice Bucket Challenge raised over $115 million for ALS charity",
+      "Germany humiliated the host nation Brazil 7-1 in the World Cup semi-final"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where two skyscrapers stood before a Tuesday morning that changed the world",
-    "location_name": "World Trade Center site, Lower Manhattan, New York, USA",
-    "lat": 40.7115,
-    "lng": -74.0134
+    "question": "Where Cristiano Ronaldo was born",
+    "location_name": "Funchal, Madeira, Portugal",
+    "lat": 32.6669,
+    "lng": -16.9241
   },
   "filmography": {
-    "answer": "russell_crowe",
-    "display": "Russell Crowe",
+    "answer": "meryl_streep",
+    "display": "Meryl Streep",
     "films": [
-      "Thor: Love and Thunder",
-      "Man of Steel",
-      "L.A. Confidential",
-      "Les Misérables",
-      "A Beautiful Mind",
-      "Gladiator"
+      "Kramer vs. Kramer",
+      "Julie & Julia",
+      "Heartburn",
+      "The Iron Lady",
+      "Sophie's Choice",
+      "The Devil Wears Prada"
     ]
   }
 }
