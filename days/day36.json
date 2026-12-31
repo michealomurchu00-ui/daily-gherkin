@@ -1,0 +1,111 @@
+{
+  "day": 36,
+  "date": "2026-12-31",
+  "career": {
+    "answer": "veron",
+    "display": "Juan Sebastián Verón",
+    "wikipedia_title": "Juan Sebastián Verón",
+    "clubs": [
+      {
+        "name": "Estudiantes",
+        "years": "1992–96",
+        "apps": 41,
+        "goals": 5
+      },
+      {
+        "name": "Boca Juniors",
+        "years": "1996–97",
+        "apps": 25,
+        "goals": 5
+      },
+      {
+        "name": "Sampdoria",
+        "years": "1997–98",
+        "apps": 36,
+        "goals": 8
+      },
+      {
+        "name": "Parma",
+        "years": "1998–99",
+        "apps": 60,
+        "goals": 12
+      },
+      {
+        "name": "Lazio",
+        "years": "1999–01",
+        "apps": 73,
+        "goals": 25
+      },
+      {
+        "name": "Manchester United",
+        "years": "2001–03",
+        "apps": 51,
+        "goals": 11
+      },
+      {
+        "name": "Chelsea",
+        "years": "2003–04",
+        "apps": 14,
+        "goals": 5
+      },
+      {
+        "name": "Inter Milan",
+        "years": "2004–06",
+        "apps": 60,
+        "goals": 14
+      },
+      {
+        "name": "Estudiantes",
+        "years": "2006–14",
+        "apps": 103,
+        "goals": 16
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "sheringham",
+    "display": "Teddy Sheringham",
+    "match": {
+      "home": "Manchester United",
+      "away": "Bayern Munich",
+      "competition": "UEFA Champions League Final",
+      "venue": "Camp Nou, Barcelona",
+      "date": "26 May 1999",
+      "wikipedia_title": "1999 UEFA Champions League Final"
+    },
+    "lineup_hint": "Man Utd: Schmeichel; G. Neville, Johnsen, Stam, Irwin; Beckham, Butt, Blomqvist, Giggs; Cole, Sheringham"
+  },
+  "earworm": {
+    "display": "Dog Days Are Over — Florence + The Machine",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 1000978082
+  },
+  "guess_the_year": {
+    "answer": 1999,
+    "clues": [
+      "Y2K hysteria gripped the world at its peak",
+      "The Matrix hit cinemas",
+      "Napster launched and shook the music industry",
+      "Stone Cold Steve Austin vs The Rock defined a generation of wrestling",
+      "Manchester United won the treble on the most dramatic night in football history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the first Olympic Games was held",
+    "location_name": "Ancient Olympia, Elis, Greece",
+    "lat": 37.6388,
+    "lng": 21.63
+  },
+  "filmography": {
+    "answer": "brad_pitt",
+    "display": "Brad Pitt",
+    "films": [
+      "Babel",
+      "Ocean's Eleven",
+      "Snatch",
+      "Inglourious Basterds",
+      "Moneyball",
+      "Fight Club"
+    ]
+  }
+}

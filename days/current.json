@@ -1,117 +1,111 @@
 {
-  "day": 35,
-  "date": "2026-12-30",
+  "day": 36,
+  "date": "2026-12-31",
   "career": {
-    "answer": "ibrahimovic",
-    "display": "Zlatan Ibrahimović",
-    "wikipedia_title": "Zlatan Ibrahimović",
+    "answer": "veron",
+    "display": "Juan Sebastián Verón",
+    "wikipedia_title": "Juan Sebastián Verón",
     "clubs": [
       {
-        "name": "Malmö FF",
+        "name": "Estudiantes",
+        "years": "1992–96",
+        "apps": 41,
+        "goals": 5
+      },
+      {
+        "name": "Boca Juniors",
+        "years": "1996–97",
+        "apps": 25,
+        "goals": 5
+      },
+      {
+        "name": "Sampdoria",
+        "years": "1997–98",
+        "apps": 36,
+        "goals": 8
+      },
+      {
+        "name": "Parma",
+        "years": "1998–99",
+        "apps": 60,
+        "goals": 12
+      },
+      {
+        "name": "Lazio",
         "years": "1999–01",
-        "apps": 40,
-        "goals": 16
-      },
-      {
-        "name": "Ajax",
-        "years": "2001–04",
-        "apps": 74,
-        "goals": 35
-      },
-      {
-        "name": "Juventus",
-        "years": "2004–06",
-        "apps": 70,
-        "goals": 23
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2006–09",
-        "apps": 88,
-        "goals": 57
-      },
-      {
-        "name": "Barcelona",
-        "years": "2009–10",
-        "apps": 29,
-        "goals": 16
-      },
-      {
-        "name": "AC Milan",
-        "years": "2010–12",
-        "apps": 61,
-        "goals": 42
-      },
-      {
-        "name": "Paris Saint-Germain",
-        "years": "2012–16",
-        "apps": 122,
-        "goals": 113
+        "apps": 73,
+        "goals": 25
       },
       {
         "name": "Manchester United",
-        "years": "2016–18",
-        "apps": 33,
-        "goals": 17
+        "years": "2001–03",
+        "apps": 51,
+        "goals": 11
       },
       {
-        "name": "LA Galaxy",
-        "years": "2018–19",
-        "apps": 52,
-        "goals": 52
+        "name": "Chelsea",
+        "years": "2003–04",
+        "apps": 14,
+        "goals": 5
       },
       {
-        "name": "AC Milan",
-        "years": "2020–23",
-        "apps": 53,
-        "goals": 28
+        "name": "Inter Milan",
+        "years": "2004–06",
+        "apps": 60,
+        "goals": 14
+      },
+      {
+        "name": "Estudiantes",
+        "years": "2006–14",
+        "apps": 103,
+        "goals": 16
       }
     ]
   },
   "starting11": {
-    "answer": "renato_sanches",
-    "display": "Renato Sanches",
+    "answer": "sheringham",
+    "display": "Teddy Sheringham",
     "match": {
-      "home": "Portugal",
-      "away": "France",
-      "competition": "UEFA European Championship Final",
-      "venue": "Stade de France, Paris",
-      "date": "10 July 2016",
-      "wikipedia_title": "UEFA Euro 2016 Final"
+      "home": "Manchester United",
+      "away": "Bayern Munich",
+      "competition": "UEFA Champions League Final",
+      "venue": "Camp Nou, Barcelona",
+      "date": "26 May 1999",
+      "wikipedia_title": "1999 UEFA Champions League Final"
     },
-    "lineup_hint": "Portugal: Rui Patrício; Cédric, Pepe, Fonte, Guerreiro; W. Carvalho, Adrien, Renato Sanches; Quaresma, Nani; Ronaldo"
+    "lineup_hint": "Man Utd: Schmeichel; G. Neville, Johnsen, Stam, Irwin; Beckham, Butt, Blomqvist, Giggs; Cole, Sheringham"
   },
   "earworm": {
-    "display": "Bittersweet Symphony — The Verve",
+    "display": "Dog Days Are Over — Florence + The Machine",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 398570642
+    "deezer_id": 1000978082
   },
   "guess_the_year": {
-    "answer": 2014,
+    "answer": 1999,
     "clues": [
-      "Malaysia Airlines flight MH370 disappeared with 239 people on board and was never found",
-      "Robin Williams died by suicide, shocking the world",
-      "Russia seized Crimea, triggering international condemnation",
-      "The Ice Bucket Challenge raised over $115 million for ALS charity",
-      "Germany humiliated the host nation Brazil 7-1 in the World Cup semi-final"
+      "Y2K hysteria gripped the world at its peak",
+      "The Matrix hit cinemas",
+      "Napster launched and shook the music industry",
+      "Stone Cold Steve Austin vs The Rock defined a generation of wrestling",
+      "Manchester United won the treble on the most dramatic night in football history"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where Cristiano Ronaldo was born",
-    "location_name": "Funchal, Madeira, Portugal",
-    "lat": 32.6669,
-    "lng": -16.9241
+    "question": "Where the first Olympic Games was held",
+    "location_name": "Ancient Olympia, Elis, Greece",
+    "lat": 37.6388,
+    "lng": 21.63
   },
   "filmography": {
-    "answer": "meryl_streep",
-    "display": "Meryl Streep",
+    "answer": "brad_pitt",
+    "display": "Brad Pitt",
     "films": [
-      "Kramer vs. Kramer",
-      "Julie & Julia",
-      "Heartburn",
-      "The Iron Lady",
-      "Sophie's Choice",
-      "The Devil Wears Prada"
+      "Babel",
+      "Ocean's Eleven",
+      "Snatch",
+      "Inglourious Basterds",
+      "Moneyball",
+      "Fight Club"
     ]
   }
 }
