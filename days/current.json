@@ -1,111 +1,93 @@
 {
-  "day": 36,
-  "date": "2026-12-31",
+  "day": 37,
+  "date": "2027-01-01",
   "career": {
-    "answer": "veron",
-    "display": "Juan Sebastián Verón",
-    "wikipedia_title": "Juan Sebastián Verón",
+    "answer": "torres",
+    "display": "Fernando Torres",
+    "wikipedia_title": "Fernando Torres",
     "clubs": [
       {
-        "name": "Estudiantes",
-        "years": "1992–96",
-        "apps": 41,
-        "goals": 5
+        "name": "Atlético Madrid",
+        "years": "2001–07",
+        "apps": 174,
+        "goals": 75
       },
       {
-        "name": "Boca Juniors",
-        "years": "1996–97",
-        "apps": 25,
-        "goals": 5
-      },
-      {
-        "name": "Sampdoria",
-        "years": "1997–98",
-        "apps": 36,
-        "goals": 8
-      },
-      {
-        "name": "Parma",
-        "years": "1998–99",
-        "apps": 60,
-        "goals": 12
-      },
-      {
-        "name": "Lazio",
-        "years": "1999–01",
-        "apps": 73,
-        "goals": 25
-      },
-      {
-        "name": "Manchester United",
-        "years": "2001–03",
-        "apps": 51,
-        "goals": 11
+        "name": "Liverpool",
+        "years": "2007–11",
+        "apps": 102,
+        "goals": 65
       },
       {
         "name": "Chelsea",
-        "years": "2003–04",
-        "apps": 14,
+        "years": "2011–15",
+        "apps": 110,
+        "goals": 20
+      },
+      {
+        "name": "AC Milan",
+        "years": "2014–15",
+        "apps": 10,
+        "goals": 1
+      },
+      {
+        "name": "Atlético Madrid",
+        "years": "2015–17",
+        "apps": 43,
+        "goals": 15
+      },
+      {
+        "name": "Sagan Tosu",
+        "years": "2018",
+        "apps": 22,
         "goals": 5
-      },
-      {
-        "name": "Inter Milan",
-        "years": "2004–06",
-        "apps": 60,
-        "goals": 14
-      },
-      {
-        "name": "Estudiantes",
-        "years": "2006–14",
-        "apps": 103,
-        "goals": 16
       }
     ]
   },
   "starting11": {
-    "answer": "sheringham",
-    "display": "Teddy Sheringham",
+    "answer": "kuyt",
+    "display": "Dirk Kuyt",
     "match": {
-      "home": "Manchester United",
-      "away": "Bayern Munich",
-      "competition": "UEFA Champions League Final",
-      "venue": "Camp Nou, Barcelona",
-      "date": "26 May 1999",
-      "wikipedia_title": "1999 UEFA Champions League Final"
+      "home": "Spain",
+      "away": "Netherlands",
+      "competition": "FIFA World Cup Final",
+      "venue": "Soccer City, Johannesburg",
+      "date": "11 July 2010",
+      "wikipedia_title": "2010 FIFA World Cup Final"
     },
-    "lineup_hint": "Man Utd: Schmeichel; G. Neville, Johnsen, Stam, Irwin; Beckham, Butt, Blomqvist, Giggs; Cole, Sheringham"
+    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
   },
   "earworm": {
-    "display": "Dog Days Are Over — Florence + The Machine",
+    "display": "Get Lucky — Daft Punk",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 1000978082
+    "deezer_id": 67238735
   },
   "guess_the_year": {
-    "answer": 1999,
+    "answer": 2006,
     "clues": [
-      "Y2K hysteria gripped the world at its peak",
-      "The Matrix hit cinemas",
-      "Napster launched and shook the music industry",
-      "Stone Cold Steve Austin vs The Rock defined a generation of wrestling",
-      "Manchester United won the treble on the most dramatic night in football history"
+      "Astronomers voted to strip Pluto of its planetary status after 76 years",
+      "Twitter launched and would reshape how news and politics worked",
+      "Saddam Hussein was executed by hanging, 56 days after sentencing",
+      "The World Cup final ended in one of sport's most infamous moments",
+      "Italy lifted the World Cup despite their captain's act of madness in the final"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the first Olympic Games was held",
-    "location_name": "Ancient Olympia, Elis, Greece",
-    "lat": 37.6388,
-    "lng": 21.63
+    "question": "Where the most notorious island prison in American history stood",
+    "location_name": "Alcatraz Island, San Francisco Bay, USA",
+    "lat": 37.8267,
+    "lng": -122.423
   },
   "filmography": {
-    "answer": "brad_pitt",
-    "display": "Brad Pitt",
+    "answer": "idris_elba",
+    "display": "Idris Elba",
     "films": [
-      "Babel",
-      "Ocean's Eleven",
-      "Snatch",
-      "Inglourious Basterds",
-      "Moneyball",
-      "Fight Club"
+      "The Jungle Book",
+      "Star Trek Beyond",
+      "Fast & Furious Presents: Hobbs & Shaw",
+      "The Suicide Squad",
+      "Prometheus",
+      "Thor"
     ]
   }
 }

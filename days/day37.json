@@ -1,0 +1,93 @@
+{
+  "day": 37,
+  "date": "2027-01-01",
+  "career": {
+    "answer": "torres",
+    "display": "Fernando Torres",
+    "wikipedia_title": "Fernando Torres",
+    "clubs": [
+      {
+        "name": "Atlético Madrid",
+        "years": "2001–07",
+        "apps": 174,
+        "goals": 75
+      },
+      {
+        "name": "Liverpool",
+        "years": "2007–11",
+        "apps": 102,
+        "goals": 65
+      },
+      {
+        "name": "Chelsea",
+        "years": "2011–15",
+        "apps": 110,
+        "goals": 20
+      },
+      {
+        "name": "AC Milan",
+        "years": "2014–15",
+        "apps": 10,
+        "goals": 1
+      },
+      {
+        "name": "Atlético Madrid",
+        "years": "2015–17",
+        "apps": 43,
+        "goals": 15
+      },
+      {
+        "name": "Sagan Tosu",
+        "years": "2018",
+        "apps": 22,
+        "goals": 5
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "kuyt",
+    "display": "Dirk Kuyt",
+    "match": {
+      "home": "Spain",
+      "away": "Netherlands",
+      "competition": "FIFA World Cup Final",
+      "venue": "Soccer City, Johannesburg",
+      "date": "11 July 2010",
+      "wikipedia_title": "2010 FIFA World Cup Final"
+    },
+    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
+  },
+  "earworm": {
+    "display": "Get Lucky — Daft Punk",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 67238735
+  },
+  "guess_the_year": {
+    "answer": 2006,
+    "clues": [
+      "Astronomers voted to strip Pluto of its planetary status after 76 years",
+      "Twitter launched and would reshape how news and politics worked",
+      "Saddam Hussein was executed by hanging, 56 days after sentencing",
+      "The World Cup final ended in one of sport's most infamous moments",
+      "Italy lifted the World Cup despite their captain's act of madness in the final"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where the most notorious island prison in American history stood",
+    "location_name": "Alcatraz Island, San Francisco Bay, USA",
+    "lat": 37.8267,
+    "lng": -122.423
+  },
+  "filmography": {
+    "answer": "idris_elba",
+    "display": "Idris Elba",
+    "films": [
+      "The Jungle Book",
+      "Star Trek Beyond",
+      "Fast & Furious Presents: Hobbs & Shaw",
+      "The Suicide Squad",
+      "Prometheus",
+      "Thor"
+    ]
+  }
+}
