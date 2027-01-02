@@ -1,93 +1,93 @@
 {
-  "day": 37,
-  "date": "2027-01-01",
+  "day": 38,
+  "date": "2027-01-02",
   "career": {
-    "answer": "torres",
-    "display": "Fernando Torres",
-    "wikipedia_title": "Fernando Torres",
+    "answer": "makelele",
+    "display": "Claude Makélélé",
+    "wikipedia_title": "Claude Makélélé",
     "clubs": [
       {
-        "name": "Atlético Madrid",
-        "years": "2001–07",
-        "apps": 174,
-        "goals": 75
+        "name": "Nantes",
+        "years": "1992–97",
+        "apps": 84,
+        "goals": 4
       },
       {
-        "name": "Liverpool",
-        "years": "2007–11",
-        "apps": 102,
-        "goals": 65
+        "name": "Marseille",
+        "years": "1997–98",
+        "apps": 60,
+        "goals": 2
+      },
+      {
+        "name": "Celta Vigo",
+        "years": "1998–00",
+        "apps": 37,
+        "goals": 0
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2000–03",
+        "apps": 107,
+        "goals": 0
       },
       {
         "name": "Chelsea",
-        "years": "2011–15",
-        "apps": 110,
-        "goals": 20
+        "years": "2003–08",
+        "apps": 144,
+        "goals": 0
       },
       {
-        "name": "AC Milan",
-        "years": "2014–15",
-        "apps": 10,
+        "name": "Paris Saint-Germain",
+        "years": "2008–11",
+        "apps": 84,
         "goals": 1
-      },
-      {
-        "name": "Atlético Madrid",
-        "years": "2015–17",
-        "apps": 43,
-        "goals": 15
-      },
-      {
-        "name": "Sagan Tosu",
-        "years": "2018",
-        "apps": 22,
-        "goals": 5
       }
     ]
   },
   "starting11": {
-    "answer": "kuyt",
-    "display": "Dirk Kuyt",
+    "answer": "malouda",
+    "display": "Florent Malouda",
     "match": {
-      "home": "Spain",
-      "away": "Netherlands",
+      "home": "France",
+      "away": "Italy",
       "competition": "FIFA World Cup Final",
-      "venue": "Soccer City, Johannesburg",
-      "date": "11 July 2010",
-      "wikipedia_title": "2010 FIFA World Cup Final"
+      "venue": "Olympiastadion, Berlin",
+      "date": "9 July 2006",
+      "wikipedia_title": "2006 FIFA World Cup Final"
     },
-    "lineup_hint": "Netherlands: Van der Sar; Van der Wiel, Mathijsen, Heitinga, Van Bronckhorst; Van Bommel, De Jong; Robben, Sneijder, Kuyt; Van Persie"
+    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
   },
   "earworm": {
-    "display": "Get Lucky — Daft Punk",
+    "display": "Take On Me — a-ha",
     "preview_url": "days/earworm.mp3",
-    "deezer_id": 67238735
+    "deezer_id": 664107
   },
   "guess_the_year": {
-    "answer": 2006,
+    "answer": 2010,
     "clues": [
-      "Astronomers voted to strip Pluto of its planetary status after 76 years",
-      "Twitter launched and would reshape how news and politics worked",
-      "Saddam Hussein was executed by hanging, 56 days after sentencing",
-      "The World Cup final ended in one of sport's most infamous moments",
-      "Italy lifted the World Cup despite their captain's act of madness in the final"
+      "A devastating earthquake killed over 200,000 people in Haiti",
+      "33 miners were rescued after spending 69 days trapped underground in Chile",
+      "Apple launched the iPad, creating a whole new product category",
+      "An oil rig explosion caused the largest accidental marine oil spill in history",
+      "Spain won their first FIFA World Cup, sealed with the latest goal in final history"
     ]
   },
   "pin_the_pickle": {
-    "question": "Where the most notorious island prison in American history stood",
-    "location_name": "Alcatraz Island, San Francisco Bay, USA",
-    "lat": 37.8267,
-    "lng": -122.423
+    "question": "Where Charles Darwin observed the wildlife that inspired his theory of evolution",
+    "location_name": "Galápagos Islands, Ecuador",
+    "lat": -0.65,
+    "lng": -90.35
   },
   "filmography": {
-    "answer": "idris_elba",
-    "display": "Idris Elba",
+    "answer": "julia_roberts",
+    "display": "Julia Roberts",
     "films": [
-      "The Jungle Book",
-      "Star Trek Beyond",
-      "Fast & Furious Presents: Hobbs & Shaw",
-      "The Suicide Squad",
-      "Prometheus",
-      "Thor"
+      "Mystic Pizza",
+      "Hook",
+      "My Best Friend's Wedding",
+      "Notting Hill",
+      "Erin Brockovich",
+      "Pretty Woman"
     ]
   }
 }

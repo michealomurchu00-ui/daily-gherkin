@@ -1,0 +1,93 @@
+{
+  "day": 38,
+  "date": "2027-01-02",
+  "career": {
+    "answer": "makelele",
+    "display": "Claude Makélélé",
+    "wikipedia_title": "Claude Makélélé",
+    "clubs": [
+      {
+        "name": "Nantes",
+        "years": "1992–97",
+        "apps": 84,
+        "goals": 4
+      },
+      {
+        "name": "Marseille",
+        "years": "1997–98",
+        "apps": 60,
+        "goals": 2
+      },
+      {
+        "name": "Celta Vigo",
+        "years": "1998–00",
+        "apps": 37,
+        "goals": 0
+      },
+      {
+        "name": "Real Madrid",
+        "years": "2000–03",
+        "apps": 107,
+        "goals": 0
+      },
+      {
+        "name": "Chelsea",
+        "years": "2003–08",
+        "apps": 144,
+        "goals": 0
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "years": "2008–11",
+        "apps": 84,
+        "goals": 1
+      }
+    ]
+  },
+  "starting11": {
+    "answer": "malouda",
+    "display": "Florent Malouda",
+    "match": {
+      "home": "France",
+      "away": "Italy",
+      "competition": "FIFA World Cup Final",
+      "venue": "Olympiastadion, Berlin",
+      "date": "9 July 2006",
+      "wikipedia_title": "2006 FIFA World Cup Final"
+    },
+    "lineup_hint": "France: Barthez; Sagnol, Thuram, Gallas, Abidal; Vieira, Makelele; Malouda, Zidane, Ribéry; Henry"
+  },
+  "earworm": {
+    "display": "Take On Me — a-ha",
+    "preview_url": "days/earworm.mp3",
+    "deezer_id": 664107
+  },
+  "guess_the_year": {
+    "answer": 2010,
+    "clues": [
+      "A devastating earthquake killed over 200,000 people in Haiti",
+      "33 miners were rescued after spending 69 days trapped underground in Chile",
+      "Apple launched the iPad, creating a whole new product category",
+      "An oil rig explosion caused the largest accidental marine oil spill in history",
+      "Spain won their first FIFA World Cup, sealed with the latest goal in final history"
+    ]
+  },
+  "pin_the_pickle": {
+    "question": "Where Charles Darwin observed the wildlife that inspired his theory of evolution",
+    "location_name": "Galápagos Islands, Ecuador",
+    "lat": -0.65,
+    "lng": -90.35
+  },
+  "filmography": {
+    "answer": "julia_roberts",
+    "display": "Julia Roberts",
+    "films": [
+      "Mystic Pizza",
+      "Hook",
+      "My Best Friend's Wedding",
+      "Notting Hill",
+      "Erin Brockovich",
+      "Pretty Woman"
+    ]
+  }
+}
